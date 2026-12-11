@@ -1,0 +1,2305 @@
+grupo_contraste,canal,zona,intervalo,centro,proporcion
+1 bajo,R,animal,0,0.01562,0.01578
+1 bajo,R,animal,1,0.04688,0.0214
+1 bajo,R,animal,2,0.07812,0.0226
+1 bajo,R,animal,3,0.10938,0.02393
+1 bajo,R,animal,4,0.14062,0.02493
+1 bajo,R,animal,5,0.17188,0.02565
+1 bajo,R,animal,6,0.20312,0.02598
+1 bajo,R,animal,7,0.23438,0.02676
+1 bajo,R,animal,8,0.26562,0.02864
+1 bajo,R,animal,9,0.29688,0.03125
+1 bajo,R,animal,10,0.32812,0.03426
+1 bajo,R,animal,11,0.35938,0.03824
+1 bajo,R,animal,12,0.39062,0.04032
+1 bajo,R,animal,13,0.42188,0.04197
+1 bajo,R,animal,14,0.45312,0.04395
+1 bajo,R,animal,15,0.48438,0.04594
+1 bajo,R,animal,16,0.51562,0.04727
+1 bajo,R,animal,17,0.54688,0.04835
+1 bajo,R,animal,18,0.57812,0.04848
+1 bajo,R,animal,19,0.60938,0.04625
+1 bajo,R,animal,20,0.64062,0.04218
+1 bajo,R,animal,21,0.67188,0.03716
+1 bajo,R,animal,22,0.70312,0.03332
+1 bajo,R,animal,23,0.73438,0.03031
+1 bajo,R,animal,24,0.76562,0.0284
+1 bajo,R,animal,25,0.79688,0.0271
+1 bajo,R,animal,26,0.82812,0.02598
+1 bajo,R,animal,27,0.85938,0.02319
+1 bajo,R,animal,28,0.89062,0.02148
+1 bajo,R,animal,29,0.92188,0.01755
+1 bajo,R,animal,30,0.95312,0.01435
+1 bajo,R,animal,31,0.98438,0.01702
+1 bajo,R,fondo,0,0.01562,0.02342
+1 bajo,R,fondo,1,0.04688,0.01754
+1 bajo,R,fondo,2,0.07812,0.02212
+1 bajo,R,fondo,3,0.10938,0.0246
+1 bajo,R,fondo,4,0.14062,0.02683
+1 bajo,R,fondo,5,0.17188,0.02846
+1 bajo,R,fondo,6,0.20312,0.03024
+1 bajo,R,fondo,7,0.23438,0.03319
+1 bajo,R,fondo,8,0.26562,0.03722
+1 bajo,R,fondo,9,0.29688,0.04229
+1 bajo,R,fondo,10,0.32812,0.04461
+1 bajo,R,fondo,11,0.35938,0.04517
+1 bajo,R,fondo,12,0.39062,0.04426
+1 bajo,R,fondo,13,0.42188,0.04469
+1 bajo,R,fondo,14,0.45312,0.04402
+1 bajo,R,fondo,15,0.48438,0.04095
+1 bajo,R,fondo,16,0.51562,0.0397
+1 bajo,R,fondo,17,0.54688,0.04238
+1 bajo,R,fondo,18,0.57812,0.04299
+1 bajo,R,fondo,19,0.60938,0.0439
+1 bajo,R,fondo,20,0.64062,0.03956
+1 bajo,R,fondo,21,0.67188,0.03511
+1 bajo,R,fondo,22,0.70312,0.03119
+1 bajo,R,fondo,23,0.73438,0.02781
+1 bajo,R,fondo,24,0.76562,0.02447
+1 bajo,R,fondo,25,0.79688,0.02026
+1 bajo,R,fondo,26,0.82812,0.02008
+1 bajo,R,fondo,27,0.85938,0.0165
+1 bajo,R,fondo,28,0.89062,0.01415
+1 bajo,R,fondo,29,0.92188,0.01151
+1 bajo,R,fondo,30,0.95312,0.01219
+1 bajo,R,fondo,31,0.98438,0.0286
+1 bajo,G,animal,0,0.01562,0.0188
+1 bajo,G,animal,1,0.04688,0.02483
+1 bajo,G,animal,2,0.07812,0.02819
+1 bajo,G,animal,3,0.10938,0.03279
+1 bajo,G,animal,4,0.14062,0.0337
+1 bajo,G,animal,5,0.17188,0.03703
+1 bajo,G,animal,6,0.20312,0.03805
+1 bajo,G,animal,7,0.23438,0.03927
+1 bajo,G,animal,8,0.26562,0.04068
+1 bajo,G,animal,9,0.29688,0.04157
+1 bajo,G,animal,10,0.32812,0.04308
+1 bajo,G,animal,11,0.35938,0.04435
+1 bajo,G,animal,12,0.39062,0.04415
+1 bajo,G,animal,13,0.42188,0.04416
+1 bajo,G,animal,14,0.45312,0.04501
+1 bajo,G,animal,15,0.48438,0.04601
+1 bajo,G,animal,16,0.51562,0.04499
+1 bajo,G,animal,17,0.54688,0.04129
+1 bajo,G,animal,18,0.57812,0.03755
+1 bajo,G,animal,19,0.60938,0.03491
+1 bajo,G,animal,20,0.64062,0.03146
+1 bajo,G,animal,21,0.67188,0.02839
+1 bajo,G,animal,22,0.70312,0.02651
+1 bajo,G,animal,23,0.73438,0.02505
+1 bajo,G,animal,24,0.76562,0.02291
+1 bajo,G,animal,25,0.79688,0.02055
+1 bajo,G,animal,26,0.82812,0.01979
+1 bajo,G,animal,27,0.85938,0.01628
+1 bajo,G,animal,28,0.89062,0.01462
+1 bajo,G,animal,29,0.92188,0.01239
+1 bajo,G,animal,30,0.95312,0.00999
+1 bajo,G,animal,31,0.98438,0.01166
+1 bajo,G,fondo,0,0.01562,0.02262
+1 bajo,G,fondo,1,0.04688,0.01991
+1 bajo,G,fondo,2,0.07812,0.02515
+1 bajo,G,fondo,3,0.10938,0.03087
+1 bajo,G,fondo,4,0.14062,0.03414
+1 bajo,G,fondo,5,0.17188,0.03683
+1 bajo,G,fondo,6,0.20312,0.03774
+1 bajo,G,fondo,7,0.23438,0.03763
+1 bajo,G,fondo,8,0.26562,0.04109
+1 bajo,G,fondo,9,0.29688,0.0452
+1 bajo,G,fondo,10,0.32812,0.04925
+1 bajo,G,fondo,11,0.35938,0.04892
+1 bajo,G,fondo,12,0.39062,0.0474
+1 bajo,G,fondo,13,0.42188,0.04418
+1 bajo,G,fondo,14,0.45312,0.04282
+1 bajo,G,fondo,15,0.48438,0.04399
+1 bajo,G,fondo,16,0.51562,0.04738
+1 bajo,G,fondo,17,0.54688,0.04107
+1 bajo,G,fondo,18,0.57812,0.03959
+1 bajo,G,fondo,19,0.60938,0.0361
+1 bajo,G,fondo,20,0.64062,0.03299
+1 bajo,G,fondo,21,0.67188,0.02888
+1 bajo,G,fondo,22,0.70312,0.02543
+1 bajo,G,fondo,23,0.73438,0.02347
+1 bajo,G,fondo,24,0.76562,0.01797
+1 bajo,G,fondo,25,0.79688,0.01566
+1 bajo,G,fondo,26,0.82812,0.01479
+1 bajo,G,fondo,27,0.85938,0.01237
+1 bajo,G,fondo,28,0.89062,0.01225
+1 bajo,G,fondo,29,0.92188,0.00947
+1 bajo,G,fondo,30,0.95312,0.00953
+1 bajo,G,fondo,31,0.98438,0.02528
+1 bajo,B,animal,0,0.01562,0.03045
+1 bajo,B,animal,1,0.04688,0.03464
+1 bajo,B,animal,2,0.07812,0.0407
+1 bajo,B,animal,3,0.10938,0.04571
+1 bajo,B,animal,4,0.14062,0.04586
+1 bajo,B,animal,5,0.17188,0.04614
+1 bajo,B,animal,6,0.20312,0.04561
+1 bajo,B,animal,7,0.23438,0.04532
+1 bajo,B,animal,8,0.26562,0.04476
+1 bajo,B,animal,9,0.29688,0.04409
+1 bajo,B,animal,10,0.32812,0.04338
+1 bajo,B,animal,11,0.35938,0.04222
+1 bajo,B,animal,12,0.39062,0.04221
+1 bajo,B,animal,13,0.42188,0.04216
+1 bajo,B,animal,14,0.45312,0.04094
+1 bajo,B,animal,15,0.48438,0.03886
+1 bajo,B,animal,16,0.51562,0.03636
+1 bajo,B,animal,17,0.54688,0.03324
+1 bajo,B,animal,18,0.57812,0.03029
+1 bajo,B,animal,19,0.60938,0.02739
+1 bajo,B,animal,20,0.64062,0.02484
+1 bajo,B,animal,21,0.67188,0.02264
+1 bajo,B,animal,22,0.70312,0.02047
+1 bajo,B,animal,23,0.73438,0.01931
+1 bajo,B,animal,24,0.76562,0.01835
+1 bajo,B,animal,25,0.79688,0.01753
+1 bajo,B,animal,26,0.82812,0.01656
+1 bajo,B,animal,27,0.85938,0.01474
+1 bajo,B,animal,28,0.89062,0.01314
+1 bajo,B,animal,29,0.92188,0.01127
+1 bajo,B,animal,30,0.95312,0.0096
+1 bajo,B,animal,31,0.98438,0.01121
+1 bajo,B,fondo,0,0.01562,0.03801
+1 bajo,B,fondo,1,0.04688,0.03262
+1 bajo,B,fondo,2,0.07812,0.03839
+1 bajo,B,fondo,3,0.10938,0.04177
+1 bajo,B,fondo,4,0.14062,0.04334
+1 bajo,B,fondo,5,0.17188,0.04684
+1 bajo,B,fondo,6,0.20312,0.04923
+1 bajo,B,fondo,7,0.23438,0.04727
+1 bajo,B,fondo,8,0.26562,0.04464
+1 bajo,B,fondo,9,0.29688,0.04309
+1 bajo,B,fondo,10,0.32812,0.04277
+1 bajo,B,fondo,11,0.35938,0.04224
+1 bajo,B,fondo,12,0.39062,0.0416
+1 bajo,B,fondo,13,0.42188,0.04011
+1 bajo,B,fondo,14,0.45312,0.04188
+1 bajo,B,fondo,15,0.48438,0.04002
+1 bajo,B,fondo,16,0.51562,0.03695
+1 bajo,B,fondo,17,0.54688,0.03439
+1 bajo,B,fondo,18,0.57812,0.03187
+1 bajo,B,fondo,19,0.60938,0.02816
+1 bajo,B,fondo,20,0.64062,0.02429
+1 bajo,B,fondo,21,0.67188,0.02215
+1 bajo,B,fondo,22,0.70312,0.01905
+1 bajo,B,fondo,23,0.73438,0.01696
+1 bajo,B,fondo,24,0.76562,0.01515
+1 bajo,B,fondo,25,0.79688,0.01369
+1 bajo,B,fondo,26,0.82812,0.01377
+1 bajo,B,fondo,27,0.85938,0.01183
+1 bajo,B,fondo,28,0.89062,0.01221
+1 bajo,B,fondo,29,0.92188,0.01007
+1 bajo,B,fondo,30,0.95312,0.00992
+1 bajo,B,fondo,31,0.98438,0.0257
+1 bajo,H,animal,0,0.01562,0.11069
+1 bajo,H,animal,1,0.04688,0.12652
+1 bajo,H,animal,2,0.07812,0.26525
+1 bajo,H,animal,3,0.10938,0.13992
+1 bajo,H,animal,4,0.14062,0.04097
+1 bajo,H,animal,5,0.17188,0.03088
+1 bajo,H,animal,6,0.20312,0.02115
+1 bajo,H,animal,7,0.23438,0.00686
+1 bajo,H,animal,8,0.26562,0.00644
+1 bajo,H,animal,9,0.29688,0.00301
+1 bajo,H,animal,10,0.32812,0.00146
+1 bajo,H,animal,11,0.35938,0.00284
+1 bajo,H,animal,12,0.39062,0.00143
+1 bajo,H,animal,13,0.42188,0.0099
+1 bajo,H,animal,14,0.45312,0.0064
+1 bajo,H,animal,15,0.48438,0.00245
+1 bajo,H,animal,16,0.51562,0.00752
+1 bajo,H,animal,17,0.54688,0.01392
+1 bajo,H,animal,18,0.57812,0.02588
+1 bajo,H,animal,19,0.60938,0.03117
+1 bajo,H,animal,20,0.64062,0.01762
+1 bajo,H,animal,21,0.67188,0.02029
+1 bajo,H,animal,22,0.70312,0.02104
+1 bajo,H,animal,23,0.73438,0.01017
+1 bajo,H,animal,24,0.76562,0.00912
+1 bajo,H,animal,25,0.79688,0.0057
+1 bajo,H,animal,26,0.82812,0.00395
+1 bajo,H,animal,27,0.85938,0.00587
+1 bajo,H,animal,28,0.89062,0.00454
+1 bajo,H,animal,29,0.92188,0.01503
+1 bajo,H,animal,30,0.95312,0.01703
+1 bajo,H,animal,31,0.98438,0.01499
+1 bajo,H,fondo,0,0.01562,0.10911
+1 bajo,H,fondo,1,0.04688,0.08317
+1 bajo,H,fondo,2,0.07812,0.12722
+1 bajo,H,fondo,3,0.10938,0.12287
+1 bajo,H,fondo,4,0.14062,0.06642
+1 bajo,H,fondo,5,0.17188,0.05538
+1 bajo,H,fondo,6,0.20312,0.05084
+1 bajo,H,fondo,7,0.23438,0.02471
+1 bajo,H,fondo,8,0.26562,0.01903
+1 bajo,H,fondo,9,0.29688,0.01031
+1 bajo,H,fondo,10,0.32812,0.00578
+1 bajo,H,fondo,11,0.35938,0.00664
+1 bajo,H,fondo,12,0.39062,0.00454
+1 bajo,H,fondo,13,0.42188,0.01134
+1 bajo,H,fondo,14,0.45312,0.01135
+1 bajo,H,fondo,15,0.48438,0.00698
+1 bajo,H,fondo,16,0.51562,0.01896
+1 bajo,H,fondo,17,0.54688,0.02718
+1 bajo,H,fondo,18,0.57812,0.05376
+1 bajo,H,fondo,19,0.60938,0.04133
+1 bajo,H,fondo,20,0.64062,0.02608
+1 bajo,H,fondo,21,0.67188,0.01668
+1 bajo,H,fondo,22,0.70312,0.01494
+1 bajo,H,fondo,23,0.73438,0.00694
+1 bajo,H,fondo,24,0.76562,0.00664
+1 bajo,H,fondo,25,0.79688,0.00424
+1 bajo,H,fondo,26,0.82812,0.00343
+1 bajo,H,fondo,27,0.85938,0.00467
+1 bajo,H,fondo,28,0.89062,0.00433
+1 bajo,H,fondo,29,0.92188,0.01314
+1 bajo,H,fondo,30,0.95312,0.01694
+1 bajo,H,fondo,31,0.98438,0.02505
+1 bajo,S,animal,0,0.01562,0.12674
+1 bajo,S,animal,1,0.04688,0.08956
+1 bajo,S,animal,2,0.07812,0.07866
+1 bajo,S,animal,3,0.10938,0.06924
+1 bajo,S,animal,4,0.14062,0.06167
+1 bajo,S,animal,5,0.17188,0.05611
+1 bajo,S,animal,6,0.20312,0.05068
+1 bajo,S,animal,7,0.23438,0.04429
+1 bajo,S,animal,8,0.26562,0.04233
+1 bajo,S,animal,9,0.29688,0.03693
+1 bajo,S,animal,10,0.32812,0.03384
+1 bajo,S,animal,11,0.35938,0.03065
+1 bajo,S,animal,12,0.39062,0.03052
+1 bajo,S,animal,13,0.42188,0.02803
+1 bajo,S,animal,14,0.45312,0.02643
+1 bajo,S,animal,15,0.48438,0.02207
+1 bajo,S,animal,16,0.51562,0.02524
+1 bajo,S,animal,17,0.54688,0.02016
+1 bajo,S,animal,18,0.57812,0.01871
+1 bajo,S,animal,19,0.60938,0.01693
+1 bajo,S,animal,20,0.64062,0.01633
+1 bajo,S,animal,21,0.67188,0.01446
+1 bajo,S,animal,22,0.70312,0.01233
+1 bajo,S,animal,23,0.73438,0.00963
+1 bajo,S,animal,24,0.76562,0.00884
+1 bajo,S,animal,25,0.79688,0.00663
+1 bajo,S,animal,26,0.82812,0.00551
+1 bajo,S,animal,27,0.85938,0.00417
+1 bajo,S,animal,28,0.89062,0.00342
+1 bajo,S,animal,29,0.92188,0.00246
+1 bajo,S,animal,30,0.95312,0.00163
+1 bajo,S,animal,31,0.98438,0.00581
+1 bajo,S,fondo,0,0.01562,0.12257
+1 bajo,S,fondo,1,0.04688,0.0812
+1 bajo,S,fondo,2,0.07812,0.07446
+1 bajo,S,fondo,3,0.10938,0.07419
+1 bajo,S,fondo,4,0.14062,0.0669
+1 bajo,S,fondo,5,0.17188,0.05668
+1 bajo,S,fondo,6,0.20312,0.04562
+1 bajo,S,fondo,7,0.23438,0.04168
+1 bajo,S,fondo,8,0.26562,0.0372
+1 bajo,S,fondo,9,0.29688,0.03453
+1 bajo,S,fondo,10,0.32812,0.03466
+1 bajo,S,fondo,11,0.35938,0.03472
+1 bajo,S,fondo,12,0.39062,0.03295
+1 bajo,S,fondo,13,0.42188,0.02762
+1 bajo,S,fondo,14,0.45312,0.02511
+1 bajo,S,fondo,15,0.48438,0.02018
+1 bajo,S,fondo,16,0.51562,0.02359
+1 bajo,S,fondo,17,0.54688,0.01875
+1 bajo,S,fondo,18,0.57812,0.01787
+1 bajo,S,fondo,19,0.60938,0.01768
+1 bajo,S,fondo,20,0.64062,0.0167
+1 bajo,S,fondo,21,0.67188,0.0149
+1 bajo,S,fondo,22,0.70312,0.01257
+1 bajo,S,fondo,23,0.73438,0.00949
+1 bajo,S,fondo,24,0.76562,0.00933
+1 bajo,S,fondo,25,0.79688,0.00798
+1 bajo,S,fondo,26,0.82812,0.00766
+1 bajo,S,fondo,27,0.85938,0.00615
+1 bajo,S,fondo,28,0.89062,0.00562
+1 bajo,S,fondo,29,0.92188,0.00505
+1 bajo,S,fondo,30,0.95312,0.00347
+1 bajo,S,fondo,31,0.98438,0.01292
+1 bajo,V,animal,0,0.01562,0.01298
+1 bajo,V,animal,1,0.04688,0.0198
+1 bajo,V,animal,2,0.07812,0.02121
+1 bajo,V,animal,3,0.10938,0.02352
+1 bajo,V,animal,4,0.14062,0.02426
+1 bajo,V,animal,5,0.17188,0.02491
+1 bajo,V,animal,6,0.20312,0.02584
+1 bajo,V,animal,7,0.23438,0.02658
+1 bajo,V,animal,8,0.26562,0.02849
+1 bajo,V,animal,9,0.29688,0.03137
+1 bajo,V,animal,10,0.32812,0.03409
+1 bajo,V,animal,11,0.35938,0.03784
+1 bajo,V,animal,12,0.39062,0.04007
+1 bajo,V,animal,13,0.42188,0.0417
+1 bajo,V,animal,14,0.45312,0.04316
+1 bajo,V,animal,15,0.48438,0.04514
+1 bajo,V,animal,16,0.51562,0.04702
+1 bajo,V,animal,17,0.54688,0.04786
+1 bajo,V,animal,18,0.57812,0.0479
+1 bajo,V,animal,19,0.60938,0.04574
+1 bajo,V,animal,20,0.64062,0.04158
+1 bajo,V,animal,21,0.67188,0.03753
+1 bajo,V,animal,22,0.70312,0.03392
+1 bajo,V,animal,23,0.73438,0.03097
+1 bajo,V,animal,24,0.76562,0.02918
+1 bajo,V,animal,25,0.79688,0.0278
+1 bajo,V,animal,26,0.82812,0.02675
+1 bajo,V,animal,27,0.85938,0.02457
+1 bajo,V,animal,28,0.89062,0.02241
+1 bajo,V,animal,29,0.92188,0.01922
+1 bajo,V,animal,30,0.95312,0.01609
+1 bajo,V,animal,31,0.98438,0.02048
+1 bajo,V,fondo,0,0.01562,0.01647
+1 bajo,V,fondo,1,0.04688,0.01417
+1 bajo,V,fondo,2,0.07812,0.01704
+1 bajo,V,fondo,3,0.10938,0.02005
+1 bajo,V,fondo,4,0.14062,0.02373
+1 bajo,V,fondo,5,0.17188,0.0269
+1 bajo,V,fondo,6,0.20312,0.02877
+1 bajo,V,fondo,7,0.23438,0.03
+1 bajo,V,fondo,8,0.26562,0.03319
+1 bajo,V,fondo,9,0.29688,0.03831
+1 bajo,V,fondo,10,0.32812,0.04227
+1 bajo,V,fondo,11,0.35938,0.04411
+1 bajo,V,fondo,12,0.39062,0.04407
+1 bajo,V,fondo,13,0.42188,0.04384
+1 bajo,V,fondo,14,0.45312,0.04379
+1 bajo,V,fondo,15,0.48438,0.04246
+1 bajo,V,fondo,16,0.51562,0.04167
+1 bajo,V,fondo,17,0.54688,0.04503
+1 bajo,V,fondo,18,0.57812,0.04568
+1 bajo,V,fondo,19,0.60938,0.04613
+1 bajo,V,fondo,20,0.64062,0.04242
+1 bajo,V,fondo,21,0.67188,0.03689
+1 bajo,V,fondo,22,0.70312,0.03244
+1 bajo,V,fondo,23,0.73438,0.02971
+1 bajo,V,fondo,24,0.76562,0.02738
+1 bajo,V,fondo,25,0.79688,0.02372
+1 bajo,V,fondo,26,0.82812,0.0222
+1 bajo,V,fondo,27,0.85938,0.01831
+1 bajo,V,fondo,28,0.89062,0.01678
+1 bajo,V,fondo,29,0.92188,0.01405
+1 bajo,V,fondo,30,0.95312,0.0134
+1 bajo,V,fondo,31,0.98438,0.03501
+1 bajo,L,animal,0,1.5625,0.02845
+1 bajo,L,animal,1,4.6875,0.02535
+1 bajo,L,animal,2,7.8125,0.02226
+1 bajo,L,animal,3,10.9375,0.023
+1 bajo,L,animal,4,14.0625,0.02378
+1 bajo,L,animal,5,17.1875,0.02629
+1 bajo,L,animal,6,20.3125,0.02967
+1 bajo,L,animal,7,23.4375,0.03149
+1 bajo,L,animal,8,26.5625,0.03337
+1 bajo,L,animal,9,29.6875,0.03548
+1 bajo,L,animal,10,32.8125,0.03794
+1 bajo,L,animal,11,35.9375,0.03989
+1 bajo,L,animal,12,39.0625,0.04183
+1 bajo,L,animal,13,42.1875,0.04318
+1 bajo,L,animal,14,45.3125,0.04385
+1 bajo,L,animal,15,48.4375,0.04498
+1 bajo,L,animal,16,51.5625,0.04673
+1 bajo,L,animal,17,54.6875,0.04723
+1 bajo,L,animal,18,57.8125,0.04479
+1 bajo,L,animal,19,60.9375,0.04084
+1 bajo,L,animal,20,64.0625,0.03789
+1 bajo,L,animal,21,67.1875,0.03436
+1 bajo,L,animal,22,70.3125,0.03141
+1 bajo,L,animal,23,73.4375,0.02922
+1 bajo,L,animal,24,76.5625,0.02788
+1 bajo,L,animal,25,79.6875,0.02542
+1 bajo,L,animal,26,82.8125,0.02333
+1 bajo,L,animal,27,85.9375,0.02138
+1 bajo,L,animal,28,89.0625,0.01801
+1 bajo,L,animal,29,92.1875,0.01537
+1 bajo,L,animal,30,95.3125,0.01204
+1 bajo,L,animal,31,98.4375,0.0133
+1 bajo,L,fondo,0,1.5625,0.02876
+1 bajo,L,fondo,1,4.6875,0.02012
+1 bajo,L,fondo,2,7.8125,0.01929
+1 bajo,L,fondo,3,10.9375,0.02259
+1 bajo,L,fondo,4,14.0625,0.02381
+1 bajo,L,fondo,5,17.1875,0.02747
+1 bajo,L,fondo,6,20.3125,0.03053
+1 bajo,L,fondo,7,23.4375,0.0326
+1 bajo,L,fondo,8,26.5625,0.03434
+1 bajo,L,fondo,9,29.6875,0.03867
+1 bajo,L,fondo,10,32.8125,0.04326
+1 bajo,L,fondo,11,35.9375,0.04651
+1 bajo,L,fondo,12,39.0625,0.04583
+1 bajo,L,fondo,13,42.1875,0.0456
+1 bajo,L,fondo,14,45.3125,0.04475
+1 bajo,L,fondo,15,48.4375,0.04374
+1 bajo,L,fondo,16,51.5625,0.04328
+1 bajo,L,fondo,17,54.6875,0.0482
+1 bajo,L,fondo,18,57.8125,0.04561
+1 bajo,L,fondo,19,60.9375,0.04269
+1 bajo,L,fondo,20,64.0625,0.03939
+1 bajo,L,fondo,21,67.1875,0.03493
+1 bajo,L,fondo,22,70.3125,0.0315
+1 bajo,L,fondo,23,73.4375,0.02823
+1 bajo,L,fondo,24,76.5625,0.02481
+1 bajo,L,fondo,25,79.6875,0.01936
+1 bajo,L,fondo,26,82.8125,0.01592
+1 bajo,L,fondo,27,85.9375,0.01584
+1 bajo,L,fondo,28,89.0625,0.01404
+1 bajo,L,fondo,29,92.1875,0.01093
+1 bajo,L,fondo,30,95.3125,0.01088
+1 bajo,L,fondo,31,98.4375,0.02653
+1 bajo,a,animal,0,-77.5,0.0
+1 bajo,a,animal,1,-72.5,0.0
+1 bajo,a,animal,2,-67.5,0.0
+1 bajo,a,animal,3,-62.5,0.0
+1 bajo,a,animal,4,-57.5,0.0
+1 bajo,a,animal,5,-52.5,0.0
+1 bajo,a,animal,6,-47.5,0.0
+1 bajo,a,animal,7,-42.5,0.0
+1 bajo,a,animal,8,-37.5,0.0
+1 bajo,a,animal,9,-32.5,1e-05
+1 bajo,a,animal,10,-27.5,1e-05
+1 bajo,a,animal,11,-22.5,1e-05
+1 bajo,a,animal,12,-17.5,0.00011
+1 bajo,a,animal,13,-12.5,0.0008
+1 bajo,a,animal,14,-7.5,0.01115
+1 bajo,a,animal,15,-2.5,0.27762
+1 bajo,a,animal,16,2.5,0.36588
+1 bajo,a,animal,17,7.5,0.1716
+1 bajo,a,animal,18,12.5,0.10118
+1 bajo,a,animal,19,17.5,0.04007
+1 bajo,a,animal,20,22.5,0.01833
+1 bajo,a,animal,21,27.5,0.00757
+1 bajo,a,animal,22,32.5,0.00439
+1 bajo,a,animal,23,37.5,0.00109
+1 bajo,a,animal,24,42.5,0.00013
+1 bajo,a,animal,25,47.5,3e-05
+1 bajo,a,animal,26,52.5,2e-05
+1 bajo,a,animal,27,57.5,1e-05
+1 bajo,a,animal,28,62.5,0.0
+1 bajo,a,animal,29,67.5,0.0
+1 bajo,a,animal,30,72.5,0.0
+1 bajo,a,animal,31,77.5,0.0
+1 bajo,a,fondo,0,-77.5,0.0
+1 bajo,a,fondo,1,-72.5,0.0
+1 bajo,a,fondo,2,-67.5,0.0
+1 bajo,a,fondo,3,-62.5,1e-05
+1 bajo,a,fondo,4,-57.5,1e-05
+1 bajo,a,fondo,5,-52.5,3e-05
+1 bajo,a,fondo,6,-47.5,0.00016
+1 bajo,a,fondo,7,-42.5,0.00034
+1 bajo,a,fondo,8,-37.5,0.00061
+1 bajo,a,fondo,9,-32.5,0.00126
+1 bajo,a,fondo,10,-27.5,0.00376
+1 bajo,a,fondo,11,-22.5,0.00772
+1 bajo,a,fondo,12,-17.5,0.01486
+1 bajo,a,fondo,13,-12.5,0.03062
+1 bajo,a,fondo,14,-7.5,0.06344
+1 bajo,a,fondo,15,-2.5,0.35675
+1 bajo,a,fondo,16,2.5,0.28605
+1 bajo,a,fondo,17,7.5,0.09223
+1 bajo,a,fondo,18,12.5,0.05594
+1 bajo,a,fondo,19,17.5,0.04258
+1 bajo,a,fondo,20,22.5,0.01718
+1 bajo,a,fondo,21,27.5,0.0062
+1 bajo,a,fondo,22,32.5,0.00379
+1 bajo,a,fondo,23,37.5,0.00388
+1 bajo,a,fondo,24,42.5,0.00289
+1 bajo,a,fondo,25,47.5,0.00209
+1 bajo,a,fondo,26,52.5,0.00192
+1 bajo,a,fondo,27,57.5,0.00206
+1 bajo,a,fondo,28,62.5,0.00129
+1 bajo,a,fondo,29,67.5,0.00176
+1 bajo,a,fondo,30,72.5,0.00058
+1 bajo,a,fondo,31,77.5,1e-05
+1 bajo,b,animal,0,-77.5,0.0
+1 bajo,b,animal,1,-72.5,0.0
+1 bajo,b,animal,2,-67.5,0.0
+1 bajo,b,animal,3,-62.5,0.0
+1 bajo,b,animal,4,-57.5,0.0
+1 bajo,b,animal,5,-52.5,0.0
+1 bajo,b,animal,6,-47.5,0.0
+1 bajo,b,animal,7,-42.5,1e-05
+1 bajo,b,animal,8,-37.5,2e-05
+1 bajo,b,animal,9,-32.5,4e-05
+1 bajo,b,animal,10,-27.5,0.00017
+1 bajo,b,animal,11,-22.5,0.00103
+1 bajo,b,animal,12,-17.5,0.00466
+1 bajo,b,animal,13,-12.5,0.01499
+1 bajo,b,animal,14,-7.5,0.04604
+1 bajo,b,animal,15,-2.5,0.13963
+1 bajo,b,animal,16,2.5,0.27192
+1 bajo,b,animal,17,7.5,0.13645
+1 bajo,b,animal,18,12.5,0.11522
+1 bajo,b,animal,19,17.5,0.09899
+1 bajo,b,animal,20,22.5,0.07043
+1 bajo,b,animal,21,27.5,0.04813
+1 bajo,b,animal,22,32.5,0.02699
+1 bajo,b,animal,23,37.5,0.0129
+1 bajo,b,animal,24,42.5,0.00681
+1 bajo,b,animal,25,47.5,0.00354
+1 bajo,b,animal,26,52.5,0.00137
+1 bajo,b,animal,27,57.5,0.00047
+1 bajo,b,animal,28,62.5,0.00013
+1 bajo,b,animal,29,67.5,4e-05
+1 bajo,b,animal,30,72.5,0.0
+1 bajo,b,animal,31,77.5,0.0
+1 bajo,b,fondo,0,-77.5,0.0
+1 bajo,b,fondo,1,-72.5,0.0
+1 bajo,b,fondo,2,-67.5,0.0
+1 bajo,b,fondo,3,-62.5,0.0
+1 bajo,b,fondo,4,-57.5,0.00034
+1 bajo,b,fondo,5,-52.5,0.00042
+1 bajo,b,fondo,6,-47.5,0.00015
+1 bajo,b,fondo,7,-42.5,0.00031
+1 bajo,b,fondo,8,-37.5,0.00045
+1 bajo,b,fondo,9,-32.5,0.00117
+1 bajo,b,fondo,10,-27.5,0.00218
+1 bajo,b,fondo,11,-22.5,0.00747
+1 bajo,b,fondo,12,-17.5,0.01246
+1 bajo,b,fondo,13,-12.5,0.03358
+1 bajo,b,fondo,14,-7.5,0.06247
+1 bajo,b,fondo,15,-2.5,0.13805
+1 bajo,b,fondo,16,2.5,0.26493
+1 bajo,b,fondo,17,7.5,0.14352
+1 bajo,b,fondo,18,12.5,0.08553
+1 bajo,b,fondo,19,17.5,0.08252
+1 bajo,b,fondo,20,22.5,0.05051
+1 bajo,b,fondo,21,27.5,0.03677
+1 bajo,b,fondo,22,32.5,0.02894
+1 bajo,b,fondo,23,37.5,0.0185
+1 bajo,b,fondo,24,42.5,0.01473
+1 bajo,b,fondo,25,47.5,0.00872
+1 bajo,b,fondo,26,52.5,0.00325
+1 bajo,b,fondo,27,57.5,0.0016
+1 bajo,b,fondo,28,62.5,0.00067
+1 bajo,b,fondo,29,67.5,0.00027
+1 bajo,b,fondo,30,72.5,0.00019
+1 bajo,b,fondo,31,77.5,0.00031
+2 medio,R,animal,0,0.01562,0.01284
+2 medio,R,animal,1,0.04688,0.01906
+2 medio,R,animal,2,0.07812,0.0264
+2 medio,R,animal,3,0.10938,0.02825
+2 medio,R,animal,4,0.14062,0.02863
+2 medio,R,animal,5,0.17188,0.02953
+2 medio,R,animal,6,0.20312,0.02975
+2 medio,R,animal,7,0.23438,0.03052
+2 medio,R,animal,8,0.26562,0.0315
+2 medio,R,animal,9,0.29688,0.03303
+2 medio,R,animal,10,0.32812,0.03432
+2 medio,R,animal,11,0.35938,0.03386
+2 medio,R,animal,12,0.39062,0.03437
+2 medio,R,animal,13,0.42188,0.03583
+2 medio,R,animal,14,0.45312,0.03648
+2 medio,R,animal,15,0.48438,0.03611
+2 medio,R,animal,16,0.51562,0.03624
+2 medio,R,animal,17,0.54688,0.03753
+2 medio,R,animal,18,0.57812,0.03936
+2 medio,R,animal,19,0.60938,0.04043
+2 medio,R,animal,20,0.64062,0.04078
+2 medio,R,animal,21,0.67188,0.04188
+2 medio,R,animal,22,0.70312,0.04184
+2 medio,R,animal,23,0.73438,0.04082
+2 medio,R,animal,24,0.76562,0.03781
+2 medio,R,animal,25,0.79688,0.03405
+2 medio,R,animal,26,0.82812,0.02914
+2 medio,R,animal,27,0.85938,0.02506
+2 medio,R,animal,28,0.89062,0.02184
+2 medio,R,animal,29,0.92188,0.01775
+2 medio,R,animal,30,0.95312,0.01445
+2 medio,R,animal,31,0.98438,0.02054
+2 medio,R,fondo,0,0.01562,0.02737
+2 medio,R,fondo,1,0.04688,0.02718
+2 medio,R,fondo,2,0.07812,0.03203
+2 medio,R,fondo,3,0.10938,0.03435
+2 medio,R,fondo,4,0.14062,0.03243
+2 medio,R,fondo,5,0.17188,0.03468
+2 medio,R,fondo,6,0.20312,0.03443
+2 medio,R,fondo,7,0.23438,0.03698
+2 medio,R,fondo,8,0.26562,0.03719
+2 medio,R,fondo,9,0.29688,0.03897
+2 medio,R,fondo,10,0.32812,0.04127
+2 medio,R,fondo,11,0.35938,0.04076
+2 medio,R,fondo,12,0.39062,0.04091
+2 medio,R,fondo,13,0.42188,0.04351
+2 medio,R,fondo,14,0.45312,0.04376
+2 medio,R,fondo,15,0.48438,0.04237
+2 medio,R,fondo,16,0.51562,0.03963
+2 medio,R,fondo,17,0.54688,0.03573
+2 medio,R,fondo,18,0.57812,0.03427
+2 medio,R,fondo,19,0.60938,0.03247
+2 medio,R,fondo,20,0.64062,0.03152
+2 medio,R,fondo,21,0.67188,0.033
+2 medio,R,fondo,22,0.70312,0.03249
+2 medio,R,fondo,23,0.73438,0.03225
+2 medio,R,fondo,24,0.76562,0.02793
+2 medio,R,fondo,25,0.79688,0.02199
+2 medio,R,fondo,26,0.82812,0.01947
+2 medio,R,fondo,27,0.85938,0.01715
+2 medio,R,fondo,28,0.89062,0.01625
+2 medio,R,fondo,29,0.92188,0.00973
+2 medio,R,fondo,30,0.95312,0.00658
+2 medio,R,fondo,31,0.98438,0.02139
+2 medio,G,animal,0,0.01562,0.01565
+2 medio,G,animal,1,0.04688,0.02724
+2 medio,G,animal,2,0.07812,0.03609
+2 medio,G,animal,3,0.10938,0.0404
+2 medio,G,animal,4,0.14062,0.04117
+2 medio,G,animal,5,0.17188,0.04088
+2 medio,G,animal,6,0.20312,0.04073
+2 medio,G,animal,7,0.23438,0.04202
+2 medio,G,animal,8,0.26562,0.04089
+2 medio,G,animal,9,0.29688,0.03792
+2 medio,G,animal,10,0.32812,0.03698
+2 medio,G,animal,11,0.35938,0.03594
+2 medio,G,animal,12,0.39062,0.03549
+2 medio,G,animal,13,0.42188,0.03599
+2 medio,G,animal,14,0.45312,0.03637
+2 medio,G,animal,15,0.48438,0.03653
+2 medio,G,animal,16,0.51562,0.03725
+2 medio,G,animal,17,0.54688,0.03798
+2 medio,G,animal,18,0.57812,0.03867
+2 medio,G,animal,19,0.60938,0.0383
+2 medio,G,animal,20,0.64062,0.03691
+2 medio,G,animal,21,0.67188,0.03453
+2 medio,G,animal,22,0.70312,0.03219
+2 medio,G,animal,23,0.73438,0.03034
+2 medio,G,animal,24,0.76562,0.02698
+2 medio,G,animal,25,0.79688,0.02348
+2 medio,G,animal,26,0.82812,0.02019
+2 medio,G,animal,27,0.85938,0.01672
+2 medio,G,animal,28,0.89062,0.01349
+2 medio,G,animal,29,0.92188,0.01092
+2 medio,G,animal,30,0.95312,0.00834
+2 medio,G,animal,31,0.98438,0.01342
+2 medio,G,fondo,0,0.01562,0.0312
+2 medio,G,fondo,1,0.04688,0.03276
+2 medio,G,fondo,2,0.07812,0.02898
+2 medio,G,fondo,3,0.10938,0.03415
+2 medio,G,fondo,4,0.14062,0.03473
+2 medio,G,fondo,5,0.17188,0.03564
+2 medio,G,fondo,6,0.20312,0.03667
+2 medio,G,fondo,7,0.23438,0.03776
+2 medio,G,fondo,8,0.26562,0.03821
+2 medio,G,fondo,9,0.29688,0.03989
+2 medio,G,fondo,10,0.32812,0.04302
+2 medio,G,fondo,11,0.35938,0.04724
+2 medio,G,fondo,12,0.39062,0.04915
+2 medio,G,fondo,13,0.42188,0.04887
+2 medio,G,fondo,14,0.45312,0.04728
+2 medio,G,fondo,15,0.48438,0.04512
+2 medio,G,fondo,16,0.51562,0.04145
+2 medio,G,fondo,17,0.54688,0.03677
+2 medio,G,fondo,18,0.57812,0.03518
+2 medio,G,fondo,19,0.60938,0.03405
+2 medio,G,fondo,20,0.64062,0.0316
+2 medio,G,fondo,21,0.67188,0.03029
+2 medio,G,fondo,22,0.70312,0.02637
+2 medio,G,fondo,23,0.73438,0.02194
+2 medio,G,fondo,24,0.76562,0.01899
+2 medio,G,fondo,25,0.79688,0.01649
+2 medio,G,fondo,26,0.82812,0.01953
+2 medio,G,fondo,27,0.85938,0.01496
+2 medio,G,fondo,28,0.89062,0.01204
+2 medio,G,fondo,29,0.92188,0.0073
+2 medio,G,fondo,30,0.95312,0.00545
+2 medio,G,fondo,31,0.98438,0.01691
+2 medio,B,animal,0,0.01562,0.02983
+2 medio,B,animal,1,0.04688,0.04312
+2 medio,B,animal,2,0.07812,0.0486
+2 medio,B,animal,3,0.10938,0.04902
+2 medio,B,animal,4,0.14062,0.05198
+2 medio,B,animal,5,0.17188,0.04857
+2 medio,B,animal,6,0.20312,0.04532
+2 medio,B,animal,7,0.23438,0.04289
+2 medio,B,animal,8,0.26562,0.0413
+2 medio,B,animal,9,0.29688,0.04018
+2 medio,B,animal,10,0.32812,0.0388
+2 medio,B,animal,11,0.35938,0.03716
+2 medio,B,animal,12,0.39062,0.03546
+2 medio,B,animal,13,0.42188,0.03432
+2 medio,B,animal,14,0.45312,0.03411
+2 medio,B,animal,15,0.48438,0.03442
+2 medio,B,animal,16,0.51562,0.03408
+2 medio,B,animal,17,0.54688,0.03283
+2 medio,B,animal,18,0.57812,0.03149
+2 medio,B,animal,19,0.60938,0.03053
+2 medio,B,animal,20,0.64062,0.02915
+2 medio,B,animal,21,0.67188,0.02628
+2 medio,B,animal,22,0.70312,0.02374
+2 medio,B,animal,23,0.73438,0.0229
+2 medio,B,animal,24,0.76562,0.02121
+2 medio,B,animal,25,0.79688,0.01882
+2 medio,B,animal,26,0.82812,0.01677
+2 medio,B,animal,27,0.85938,0.01431
+2 medio,B,animal,28,0.89062,0.01262
+2 medio,B,animal,29,0.92188,0.00981
+2 medio,B,animal,30,0.95312,0.00714
+2 medio,B,animal,31,0.98438,0.01325
+2 medio,B,fondo,0,0.01562,0.07034
+2 medio,B,fondo,1,0.04688,0.04135
+2 medio,B,fondo,2,0.07812,0.04315
+2 medio,B,fondo,3,0.10938,0.04454
+2 medio,B,fondo,4,0.14062,0.04411
+2 medio,B,fondo,5,0.17188,0.04342
+2 medio,B,fondo,6,0.20312,0.0444
+2 medio,B,fondo,7,0.23438,0.04479
+2 medio,B,fondo,8,0.26562,0.04648
+2 medio,B,fondo,9,0.29688,0.05102
+2 medio,B,fondo,10,0.32812,0.04595
+2 medio,B,fondo,11,0.35938,0.04381
+2 medio,B,fondo,12,0.39062,0.04222
+2 medio,B,fondo,13,0.42188,0.03949
+2 medio,B,fondo,14,0.45312,0.03652
+2 medio,B,fondo,15,0.48438,0.03326
+2 medio,B,fondo,16,0.51562,0.02929
+2 medio,B,fondo,17,0.54688,0.02657
+2 medio,B,fondo,18,0.57812,0.02436
+2 medio,B,fondo,19,0.60938,0.02306
+2 medio,B,fondo,20,0.64062,0.02134
+2 medio,B,fondo,21,0.67188,0.01995
+2 medio,B,fondo,22,0.70312,0.01859
+2 medio,B,fondo,23,0.73438,0.01775
+2 medio,B,fondo,24,0.76562,0.01658
+2 medio,B,fondo,25,0.79688,0.01361
+2 medio,B,fondo,26,0.82812,0.01633
+2 medio,B,fondo,27,0.85938,0.01434
+2 medio,B,fondo,28,0.89062,0.00926
+2 medio,B,fondo,29,0.92188,0.0077
+2 medio,B,fondo,30,0.95312,0.0078
+2 medio,B,fondo,31,0.98438,0.01861
+2 medio,H,animal,0,0.01562,0.08407
+2 medio,H,animal,1,0.04688,0.13672
+2 medio,H,animal,2,0.07812,0.27024
+2 medio,H,animal,3,0.10938,0.13253
+2 medio,H,animal,4,0.14062,0.0376
+2 medio,H,animal,5,0.17188,0.02674
+2 medio,H,animal,6,0.20312,0.01963
+2 medio,H,animal,7,0.23438,0.00602
+2 medio,H,animal,8,0.26562,0.00779
+2 medio,H,animal,9,0.29688,0.00289
+2 medio,H,animal,10,0.32812,0.00195
+2 medio,H,animal,11,0.35938,0.00349
+2 medio,H,animal,12,0.39062,0.00195
+2 medio,H,animal,13,0.42188,0.01177
+2 medio,H,animal,14,0.45312,0.00887
+2 medio,H,animal,15,0.48438,0.00282
+2 medio,H,animal,16,0.51562,0.00757
+2 medio,H,animal,17,0.54688,0.01482
+2 medio,H,animal,18,0.57812,0.02636
+2 medio,H,animal,19,0.60938,0.02625
+2 medio,H,animal,20,0.64062,0.01864
+2 medio,H,animal,21,0.67188,0.02063
+2 medio,H,animal,22,0.70312,0.02244
+2 medio,H,animal,23,0.73438,0.0111
+2 medio,H,animal,24,0.76562,0.00916
+2 medio,H,animal,25,0.79688,0.00811
+2 medio,H,animal,26,0.82812,0.00568
+2 medio,H,animal,27,0.85938,0.00794
+2 medio,H,animal,28,0.89062,0.00629
+2 medio,H,animal,29,0.92188,0.01639
+2 medio,H,animal,30,0.95312,0.02073
+2 medio,H,animal,31,0.98438,0.02281
+2 medio,H,fondo,0,0.01562,0.07736
+2 medio,H,fondo,1,0.04688,0.08419
+2 medio,H,fondo,2,0.07812,0.13774
+2 medio,H,fondo,3,0.10938,0.10761
+2 medio,H,fondo,4,0.14062,0.05973
+2 medio,H,fondo,5,0.17188,0.0535
+2 medio,H,fondo,6,0.20312,0.05741
+2 medio,H,fondo,7,0.23438,0.04222
+2 medio,H,fondo,8,0.26562,0.03759
+2 medio,H,fondo,9,0.29688,0.02391
+2 medio,H,fondo,10,0.32812,0.01324
+2 medio,H,fondo,11,0.35938,0.01119
+2 medio,H,fondo,12,0.39062,0.00669
+2 medio,H,fondo,13,0.42188,0.00941
+2 medio,H,fondo,14,0.45312,0.0089
+2 medio,H,fondo,15,0.48438,0.00516
+2 medio,H,fondo,16,0.51562,0.01519
+2 medio,H,fondo,17,0.54688,0.02624
+2 medio,H,fondo,18,0.57812,0.036
+2 medio,H,fondo,19,0.60938,0.03975
+2 medio,H,fondo,20,0.64062,0.02288
+2 medio,H,fondo,21,0.67188,0.01605
+2 medio,H,fondo,22,0.70312,0.01651
+2 medio,H,fondo,23,0.73438,0.01136
+2 medio,H,fondo,24,0.76562,0.00879
+2 medio,H,fondo,25,0.79688,0.00734
+2 medio,H,fondo,26,0.82812,0.00364
+2 medio,H,fondo,27,0.85938,0.00509
+2 medio,H,fondo,28,0.89062,0.00466
+2 medio,H,fondo,29,0.92188,0.01149
+2 medio,H,fondo,30,0.95312,0.01618
+2 medio,H,fondo,31,0.98438,0.02296
+2 medio,S,animal,0,0.01562,0.08866
+2 medio,S,animal,1,0.04688,0.09281
+2 medio,S,animal,2,0.07812,0.08188
+2 medio,S,animal,3,0.10938,0.07443
+2 medio,S,animal,4,0.14062,0.06524
+2 medio,S,animal,5,0.17188,0.05588
+2 medio,S,animal,6,0.20312,0.04929
+2 medio,S,animal,7,0.23438,0.04263
+2 medio,S,animal,8,0.26562,0.03977
+2 medio,S,animal,9,0.29688,0.03575
+2 medio,S,animal,10,0.32812,0.03384
+2 medio,S,animal,11,0.35938,0.03156
+2 medio,S,animal,12,0.39062,0.03028
+2 medio,S,animal,13,0.42188,0.02698
+2 medio,S,animal,14,0.45312,0.02538
+2 medio,S,animal,15,0.48438,0.02198
+2 medio,S,animal,16,0.51562,0.02727
+2 medio,S,animal,17,0.54688,0.02282
+2 medio,S,animal,18,0.57812,0.02095
+2 medio,S,animal,19,0.60938,0.01902
+2 medio,S,animal,20,0.64062,0.01794
+2 medio,S,animal,21,0.67188,0.01618
+2 medio,S,animal,22,0.70312,0.01433
+2 medio,S,animal,23,0.73438,0.01198
+2 medio,S,animal,24,0.76562,0.01155
+2 medio,S,animal,25,0.79688,0.00915
+2 medio,S,animal,26,0.82812,0.00783
+2 medio,S,animal,27,0.85938,0.00594
+2 medio,S,animal,28,0.89062,0.00461
+2 medio,S,animal,29,0.92188,0.0034
+2 medio,S,animal,30,0.95312,0.00272
+2 medio,S,animal,31,0.98438,0.00794
+2 medio,S,fondo,0,0.01562,0.07573
+2 medio,S,fondo,1,0.04688,0.06696
+2 medio,S,fondo,2,0.07812,0.05715
+2 medio,S,fondo,3,0.10938,0.0593
+2 medio,S,fondo,4,0.14062,0.05784
+2 medio,S,fondo,5,0.17188,0.05594
+2 medio,S,fondo,6,0.20312,0.05049
+2 medio,S,fondo,7,0.23438,0.04733
+2 medio,S,fondo,8,0.26562,0.04633
+2 medio,S,fondo,9,0.29688,0.04264
+2 medio,S,fondo,10,0.32812,0.03933
+2 medio,S,fondo,11,0.35938,0.03516
+2 medio,S,fondo,12,0.39062,0.03563
+2 medio,S,fondo,13,0.42188,0.03304
+2 medio,S,fondo,14,0.45312,0.03067
+2 medio,S,fondo,15,0.48438,0.02481
+2 medio,S,fondo,16,0.51562,0.02988
+2 medio,S,fondo,17,0.54688,0.02261
+2 medio,S,fondo,18,0.57812,0.02089
+2 medio,S,fondo,19,0.60938,0.02064
+2 medio,S,fondo,20,0.64062,0.01874
+2 medio,S,fondo,21,0.67188,0.01857
+2 medio,S,fondo,22,0.70312,0.01402
+2 medio,S,fondo,23,0.73438,0.01189
+2 medio,S,fondo,24,0.76562,0.01174
+2 medio,S,fondo,25,0.79688,0.00952
+2 medio,S,fondo,26,0.82812,0.0081
+2 medio,S,fondo,27,0.85938,0.00677
+2 medio,S,fondo,28,0.89062,0.00691
+2 medio,S,fondo,29,0.92188,0.00741
+2 medio,S,fondo,30,0.95312,0.00838
+2 medio,S,fondo,31,0.98438,0.02559
+2 medio,V,animal,0,0.01562,0.00929
+2 medio,V,animal,1,0.04688,0.01749
+2 medio,V,animal,2,0.07812,0.02542
+2 medio,V,animal,3,0.10938,0.0262
+2 medio,V,animal,4,0.14062,0.02794
+2 medio,V,animal,5,0.17188,0.02881
+2 medio,V,animal,6,0.20312,0.02973
+2 medio,V,animal,7,0.23438,0.03074
+2 medio,V,animal,8,0.26562,0.03193
+2 medio,V,animal,9,0.29688,0.0332
+2 medio,V,animal,10,0.32812,0.03435
+2 medio,V,animal,11,0.35938,0.03404
+2 medio,V,animal,12,0.39062,0.03431
+2 medio,V,animal,13,0.42188,0.03531
+2 medio,V,animal,14,0.45312,0.036
+2 medio,V,animal,15,0.48438,0.03567
+2 medio,V,animal,16,0.51562,0.03588
+2 medio,V,animal,17,0.54688,0.03742
+2 medio,V,animal,18,0.57812,0.03886
+2 medio,V,animal,19,0.60938,0.03968
+2 medio,V,animal,20,0.64062,0.04054
+2 medio,V,animal,21,0.67188,0.04125
+2 medio,V,animal,22,0.70312,0.0407
+2 medio,V,animal,23,0.73438,0.04023
+2 medio,V,animal,24,0.76562,0.03808
+2 medio,V,animal,25,0.79688,0.03522
+2 medio,V,animal,26,0.82812,0.031
+2 medio,V,animal,27,0.85938,0.02709
+2 medio,V,animal,28,0.89062,0.02384
+2 medio,V,animal,29,0.92188,0.0201
+2 medio,V,animal,30,0.95312,0.01561
+2 medio,V,animal,31,0.98438,0.02405
+2 medio,V,fondo,0,0.01562,0.01968
+2 medio,V,fondo,1,0.04688,0.02022
+2 medio,V,fondo,2,0.07812,0.0239
+2 medio,V,fondo,3,0.10938,0.02561
+2 medio,V,fondo,4,0.14062,0.02548
+2 medio,V,fondo,5,0.17188,0.0272
+2 medio,V,fondo,6,0.20312,0.03129
+2 medio,V,fondo,7,0.23438,0.03476
+2 medio,V,fondo,8,0.26562,0.03611
+2 medio,V,fondo,9,0.29688,0.03884
+2 medio,V,fondo,10,0.32812,0.03837
+2 medio,V,fondo,11,0.35938,0.04012
+2 medio,V,fondo,12,0.39062,0.0416
+2 medio,V,fondo,13,0.42188,0.04474
+2 medio,V,fondo,14,0.45312,0.04677
+2 medio,V,fondo,15,0.48438,0.0451
+2 medio,V,fondo,16,0.51562,0.04345
+2 medio,V,fondo,17,0.54688,0.03996
+2 medio,V,fondo,18,0.57812,0.03748
+2 medio,V,fondo,19,0.60938,0.03484
+2 medio,V,fondo,20,0.64062,0.03384
+2 medio,V,fondo,21,0.67188,0.03457
+2 medio,V,fondo,22,0.70312,0.03439
+2 medio,V,fondo,23,0.73438,0.03451
+2 medio,V,fondo,24,0.76562,0.03057
+2 medio,V,fondo,25,0.79688,0.02406
+2 medio,V,fondo,26,0.82812,0.02242
+2 medio,V,fondo,27,0.85938,0.02009
+2 medio,V,fondo,28,0.89062,0.01964
+2 medio,V,fondo,29,0.92188,0.01271
+2 medio,V,fondo,30,0.95312,0.0102
+2 medio,V,fondo,31,0.98438,0.02744
+2 medio,L,animal,0,1.5625,0.02363
+2 medio,L,animal,1,4.6875,0.03081
+2 medio,L,animal,2,7.8125,0.02622
+2 medio,L,animal,3,10.9375,0.02796
+2 medio,L,animal,4,14.0625,0.03019
+2 medio,L,animal,5,17.1875,0.0315
+2 medio,L,animal,6,20.3125,0.03224
+2 medio,L,animal,7,23.4375,0.0336
+2 medio,L,animal,8,26.5625,0.03519
+2 medio,L,animal,9,29.6875,0.03621
+2 medio,L,animal,10,32.8125,0.03623
+2 medio,L,animal,11,35.9375,0.03578
+2 medio,L,animal,12,39.0625,0.03423
+2 medio,L,animal,13,42.1875,0.03412
+2 medio,L,animal,14,45.3125,0.03464
+2 medio,L,animal,15,48.4375,0.03577
+2 medio,L,animal,16,51.5625,0.03711
+2 medio,L,animal,17,54.6875,0.03872
+2 medio,L,animal,18,57.8125,0.03919
+2 medio,L,animal,19,60.9375,0.04048
+2 medio,L,animal,20,64.0625,0.04151
+2 medio,L,animal,21,67.1875,0.04089
+2 medio,L,animal,22,70.3125,0.0381
+2 medio,L,animal,23,73.4375,0.0363
+2 medio,L,animal,24,76.5625,0.03454
+2 medio,L,animal,25,79.6875,0.03066
+2 medio,L,animal,26,82.8125,0.02587
+2 medio,L,animal,27,85.9375,0.02177
+2 medio,L,animal,28,89.0625,0.01731
+2 medio,L,animal,29,92.1875,0.01403
+2 medio,L,animal,30,95.3125,0.01031
+2 medio,L,animal,31,98.4375,0.01488
+2 medio,L,fondo,0,1.5625,0.03953
+2 medio,L,fondo,1,4.6875,0.03094
+2 medio,L,fondo,2,7.8125,0.02195
+2 medio,L,fondo,3,10.9375,0.02508
+2 medio,L,fondo,4,14.0625,0.03197
+2 medio,L,fondo,5,17.1875,0.02993
+2 medio,L,fondo,6,20.3125,0.03112
+2 medio,L,fondo,7,23.4375,0.03174
+2 medio,L,fondo,8,26.5625,0.03348
+2 medio,L,fondo,9,29.6875,0.03514
+2 medio,L,fondo,10,32.8125,0.03701
+2 medio,L,fondo,11,35.9375,0.04017
+2 medio,L,fondo,12,39.0625,0.0439
+2 medio,L,fondo,13,42.1875,0.04723
+2 medio,L,fondo,14,45.3125,0.04882
+2 medio,L,fondo,15,48.4375,0.04777
+2 medio,L,fondo,16,51.5625,0.04437
+2 medio,L,fondo,17,54.6875,0.04292
+2 medio,L,fondo,18,57.8125,0.04013
+2 medio,L,fondo,19,60.9375,0.03556
+2 medio,L,fondo,20,64.0625,0.03495
+2 medio,L,fondo,21,67.1875,0.03335
+2 medio,L,fondo,22,70.3125,0.03271
+2 medio,L,fondo,23,73.4375,0.02836
+2 medio,L,fondo,24,76.5625,0.02403
+2 medio,L,fondo,25,79.6875,0.01982
+2 medio,L,fondo,26,82.8125,0.01812
+2 medio,L,fondo,27,85.9375,0.02091
+2 medio,L,fondo,28,89.0625,0.01611
+2 medio,L,fondo,29,92.1875,0.00948
+2 medio,L,fondo,30,95.3125,0.00629
+2 medio,L,fondo,31,98.4375,0.01714
+2 medio,a,animal,0,-77.5,0.0
+2 medio,a,animal,1,-72.5,0.0
+2 medio,a,animal,2,-67.5,0.0
+2 medio,a,animal,3,-62.5,0.0
+2 medio,a,animal,4,-57.5,0.0
+2 medio,a,animal,5,-52.5,0.0
+2 medio,a,animal,6,-47.5,0.0
+2 medio,a,animal,7,-42.5,0.0
+2 medio,a,animal,8,-37.5,0.0
+2 medio,a,animal,9,-32.5,0.0
+2 medio,a,animal,10,-27.5,0.0
+2 medio,a,animal,11,-22.5,2e-05
+2 medio,a,animal,12,-17.5,0.0001
+2 medio,a,animal,13,-12.5,0.00107
+2 medio,a,animal,14,-7.5,0.01535
+2 medio,a,animal,15,-2.5,0.23057
+2 medio,a,animal,16,2.5,0.36841
+2 medio,a,animal,17,7.5,0.17354
+2 medio,a,animal,18,12.5,0.10257
+2 medio,a,animal,19,17.5,0.06059
+2 medio,a,animal,20,22.5,0.0282
+2 medio,a,animal,21,27.5,0.01263
+2 medio,a,animal,22,32.5,0.00517
+2 medio,a,animal,23,37.5,0.00137
+2 medio,a,animal,24,42.5,0.00029
+2 medio,a,animal,25,47.5,7e-05
+2 medio,a,animal,26,52.5,2e-05
+2 medio,a,animal,27,57.5,0.0
+2 medio,a,animal,28,62.5,0.0
+2 medio,a,animal,29,67.5,0.0
+2 medio,a,animal,30,72.5,0.0
+2 medio,a,animal,31,77.5,0.0
+2 medio,a,fondo,0,-77.5,0.0
+2 medio,a,fondo,1,-72.5,0.0
+2 medio,a,fondo,2,-67.5,0.0
+2 medio,a,fondo,3,-62.5,0.0
+2 medio,a,fondo,4,-57.5,0.0
+2 medio,a,fondo,5,-52.5,2e-05
+2 medio,a,fondo,6,-47.5,0.00013
+2 medio,a,fondo,7,-42.5,0.00062
+2 medio,a,fondo,8,-37.5,0.00218
+2 medio,a,fondo,9,-32.5,0.00511
+2 medio,a,fondo,10,-27.5,0.01055
+2 medio,a,fondo,11,-22.5,0.02078
+2 medio,a,fondo,12,-17.5,0.04212
+2 medio,a,fondo,13,-12.5,0.05583
+2 medio,a,fondo,14,-7.5,0.06935
+2 medio,a,fondo,15,-2.5,0.26083
+2 medio,a,fondo,16,2.5,0.29487
+2 medio,a,fondo,17,7.5,0.11165
+2 medio,a,fondo,18,12.5,0.04524
+2 medio,a,fondo,19,17.5,0.02554
+2 medio,a,fondo,20,22.5,0.02661
+2 medio,a,fondo,21,27.5,0.00942
+2 medio,a,fondo,22,32.5,0.00723
+2 medio,a,fondo,23,37.5,0.00601
+2 medio,a,fondo,24,42.5,0.00243
+2 medio,a,fondo,25,47.5,0.00126
+2 medio,a,fondo,26,52.5,0.00074
+2 medio,a,fondo,27,57.5,0.00059
+2 medio,a,fondo,28,62.5,0.00023
+2 medio,a,fondo,29,67.5,0.00026
+2 medio,a,fondo,30,72.5,0.00034
+2 medio,a,fondo,31,77.5,4e-05
+2 medio,b,animal,0,-77.5,0.0
+2 medio,b,animal,1,-72.5,0.0
+2 medio,b,animal,2,-67.5,0.0
+2 medio,b,animal,3,-62.5,0.0
+2 medio,b,animal,4,-57.5,0.0
+2 medio,b,animal,5,-52.5,0.0
+2 medio,b,animal,6,-47.5,1e-05
+2 medio,b,animal,7,-42.5,1e-05
+2 medio,b,animal,8,-37.5,4e-05
+2 medio,b,animal,9,-32.5,0.00024
+2 medio,b,animal,10,-27.5,0.00078
+2 medio,b,animal,11,-22.5,0.00172
+2 medio,b,animal,12,-17.5,0.00368
+2 medio,b,animal,13,-12.5,0.01368
+2 medio,b,animal,14,-7.5,0.05305
+2 medio,b,animal,15,-2.5,0.14495
+2 medio,b,animal,16,2.5,0.26196
+2 medio,b,animal,17,7.5,0.14227
+2 medio,b,animal,18,12.5,0.10202
+2 medio,b,animal,19,17.5,0.08374
+2 medio,b,animal,20,22.5,0.06316
+2 medio,b,animal,21,27.5,0.04811
+2 medio,b,animal,22,32.5,0.03714
+2 medio,b,animal,23,37.5,0.02225
+2 medio,b,animal,24,42.5,0.01377
+2 medio,b,animal,25,47.5,0.00554
+2 medio,b,animal,26,52.5,0.00147
+2 medio,b,animal,27,57.5,0.00036
+2 medio,b,animal,28,62.5,4e-05
+2 medio,b,animal,29,67.5,0.0
+2 medio,b,animal,30,72.5,0.0
+2 medio,b,animal,31,77.5,0.0
+2 medio,b,fondo,0,-77.5,1e-05
+2 medio,b,fondo,1,-72.5,1e-05
+2 medio,b,fondo,2,-67.5,1e-05
+2 medio,b,fondo,3,-62.5,5e-05
+2 medio,b,fondo,4,-57.5,0.00029
+2 medio,b,fondo,5,-52.5,0.0004
+2 medio,b,fondo,6,-47.5,0.00196
+2 medio,b,fondo,7,-42.5,0.00154
+2 medio,b,fondo,8,-37.5,0.00256
+2 medio,b,fondo,9,-32.5,0.00449
+2 medio,b,fondo,10,-27.5,0.00766
+2 medio,b,fondo,11,-22.5,0.0061
+2 medio,b,fondo,12,-17.5,0.01359
+2 medio,b,fondo,13,-12.5,0.02361
+2 medio,b,fondo,14,-7.5,0.05798
+2 medio,b,fondo,15,-2.5,0.11984
+2 medio,b,fondo,16,2.5,0.22447
+2 medio,b,fondo,17,7.5,0.13073
+2 medio,b,fondo,18,12.5,0.10478
+2 medio,b,fondo,19,17.5,0.08472
+2 medio,b,fondo,20,22.5,0.0668
+2 medio,b,fondo,21,27.5,0.05223
+2 medio,b,fondo,22,32.5,0.03488
+2 medio,b,fondo,23,37.5,0.02639
+2 medio,b,fondo,24,42.5,0.01499
+2 medio,b,fondo,25,47.5,0.01041
+2 medio,b,fondo,26,52.5,0.00545
+2 medio,b,fondo,27,57.5,0.00232
+2 medio,b,fondo,28,62.5,0.00092
+2 medio,b,fondo,29,67.5,0.00046
+2 medio,b,fondo,30,72.5,0.00022
+2 medio,b,fondo,31,77.5,0.00013
+3 alto,R,animal,0,0.01562,0.01511
+3 alto,R,animal,1,0.04688,0.02655
+3 alto,R,animal,2,0.07812,0.03868
+3 alto,R,animal,3,0.10938,0.04645
+3 alto,R,animal,4,0.14062,0.05076
+3 alto,R,animal,5,0.17188,0.05008
+3 alto,R,animal,6,0.20312,0.04568
+3 alto,R,animal,7,0.23438,0.04142
+3 alto,R,animal,8,0.26562,0.03725
+3 alto,R,animal,9,0.29688,0.03422
+3 alto,R,animal,10,0.32812,0.03134
+3 alto,R,animal,11,0.35938,0.02936
+3 alto,R,animal,12,0.39062,0.02745
+3 alto,R,animal,13,0.42188,0.02636
+3 alto,R,animal,14,0.45312,0.0258
+3 alto,R,animal,15,0.48438,0.0262
+3 alto,R,animal,16,0.51562,0.0271
+3 alto,R,animal,17,0.54688,0.02786
+3 alto,R,animal,18,0.57812,0.02865
+3 alto,R,animal,19,0.60938,0.02989
+3 alto,R,animal,20,0.64062,0.03058
+3 alto,R,animal,21,0.67188,0.03177
+3 alto,R,animal,22,0.70312,0.03294
+3 alto,R,animal,23,0.73438,0.03261
+3 alto,R,animal,24,0.76562,0.03197
+3 alto,R,animal,25,0.79688,0.03026
+3 alto,R,animal,26,0.82812,0.03016
+3 alto,R,animal,27,0.85938,0.02758
+3 alto,R,animal,28,0.89062,0.02463
+3 alto,R,animal,29,0.92188,0.02109
+3 alto,R,animal,30,0.95312,0.01946
+3 alto,R,animal,31,0.98438,0.02075
+3 alto,R,fondo,0,0.01562,0.03961
+3 alto,R,fondo,1,0.04688,0.03374
+3 alto,R,fondo,2,0.07812,0.03132
+3 alto,R,fondo,3,0.10938,0.03425
+3 alto,R,fondo,4,0.14062,0.03059
+3 alto,R,fondo,5,0.17188,0.0338
+3 alto,R,fondo,6,0.20312,0.0327
+3 alto,R,fondo,7,0.23438,0.03322
+3 alto,R,fondo,8,0.26562,0.03168
+3 alto,R,fondo,9,0.29688,0.03097
+3 alto,R,fondo,10,0.32812,0.02939
+3 alto,R,fondo,11,0.35938,0.02759
+3 alto,R,fondo,12,0.39062,0.02758
+3 alto,R,fondo,13,0.42188,0.02814
+3 alto,R,fondo,14,0.45312,0.0279
+3 alto,R,fondo,15,0.48438,0.02673
+3 alto,R,fondo,16,0.51562,0.02578
+3 alto,R,fondo,17,0.54688,0.02562
+3 alto,R,fondo,18,0.57812,0.02653
+3 alto,R,fondo,19,0.60938,0.02663
+3 alto,R,fondo,20,0.64062,0.02762
+3 alto,R,fondo,21,0.67188,0.02818
+3 alto,R,fondo,22,0.70312,0.02738
+3 alto,R,fondo,23,0.73438,0.03075
+3 alto,R,fondo,24,0.76562,0.02921
+3 alto,R,fondo,25,0.79688,0.02784
+3 alto,R,fondo,26,0.82812,0.0243
+3 alto,R,fondo,27,0.85938,0.02589
+3 alto,R,fondo,28,0.89062,0.02749
+3 alto,R,fondo,29,0.92188,0.02957
+3 alto,R,fondo,30,0.95312,0.03486
+3 alto,R,fondo,31,0.98438,0.08315
+3 alto,G,animal,0,0.01562,0.01921
+3 alto,G,animal,1,0.04688,0.03033
+3 alto,G,animal,2,0.07812,0.04646
+3 alto,G,animal,3,0.10938,0.05664
+3 alto,G,animal,4,0.14062,0.05864
+3 alto,G,animal,5,0.17188,0.05573
+3 alto,G,animal,6,0.20312,0.05023
+3 alto,G,animal,7,0.23438,0.04492
+3 alto,G,animal,8,0.26562,0.04062
+3 alto,G,animal,9,0.29688,0.03694
+3 alto,G,animal,10,0.32812,0.03437
+3 alto,G,animal,11,0.35938,0.03208
+3 alto,G,animal,12,0.39062,0.02973
+3 alto,G,animal,13,0.42188,0.02747
+3 alto,G,animal,14,0.45312,0.02585
+3 alto,G,animal,15,0.48438,0.02478
+3 alto,G,animal,16,0.51562,0.0249
+3 alto,G,animal,17,0.54688,0.02569
+3 alto,G,animal,18,0.57812,0.02698
+3 alto,G,animal,19,0.60938,0.02724
+3 alto,G,animal,20,0.64062,0.02783
+3 alto,G,animal,21,0.67188,0.02905
+3 alto,G,animal,22,0.70312,0.02881
+3 alto,G,animal,23,0.73438,0.02837
+3 alto,G,animal,24,0.76562,0.02797
+3 alto,G,animal,25,0.79688,0.02606
+3 alto,G,animal,26,0.82812,0.02322
+3 alto,G,animal,27,0.85938,0.02085
+3 alto,G,animal,28,0.89062,0.01988
+3 alto,G,animal,29,0.92188,0.01901
+3 alto,G,animal,30,0.95312,0.01537
+3 alto,G,animal,31,0.98438,0.01478
+3 alto,G,fondo,0,0.01562,0.04102
+3 alto,G,fondo,1,0.04688,0.04422
+3 alto,G,fondo,2,0.07812,0.03844
+3 alto,G,fondo,3,0.10938,0.03416
+3 alto,G,fondo,4,0.14062,0.02879
+3 alto,G,fondo,5,0.17188,0.02775
+3 alto,G,fondo,6,0.20312,0.02712
+3 alto,G,fondo,7,0.23438,0.03056
+3 alto,G,fondo,8,0.26562,0.03185
+3 alto,G,fondo,9,0.29688,0.0316
+3 alto,G,fondo,10,0.32812,0.02884
+3 alto,G,fondo,11,0.35938,0.02565
+3 alto,G,fondo,12,0.39062,0.02413
+3 alto,G,fondo,13,0.42188,0.02452
+3 alto,G,fondo,14,0.45312,0.02524
+3 alto,G,fondo,15,0.48438,0.02676
+3 alto,G,fondo,16,0.51562,0.02761
+3 alto,G,fondo,17,0.54688,0.02994
+3 alto,G,fondo,18,0.57812,0.03202
+3 alto,G,fondo,19,0.60938,0.03303
+3 alto,G,fondo,20,0.64062,0.03383
+3 alto,G,fondo,21,0.67188,0.03549
+3 alto,G,fondo,22,0.70312,0.03492
+3 alto,G,fondo,23,0.73438,0.03185
+3 alto,G,fondo,24,0.76562,0.02935
+3 alto,G,fondo,25,0.79688,0.02467
+3 alto,G,fondo,26,0.82812,0.02529
+3 alto,G,fondo,27,0.85938,0.02452
+3 alto,G,fondo,28,0.89062,0.02106
+3 alto,G,fondo,29,0.92188,0.02445
+3 alto,G,fondo,30,0.95312,0.03058
+3 alto,G,fondo,31,0.98438,0.07073
+3 alto,B,animal,0,0.01562,0.03031
+3 alto,B,animal,1,0.04688,0.04532
+3 alto,B,animal,2,0.07812,0.05503
+3 alto,B,animal,3,0.10938,0.05806
+3 alto,B,animal,4,0.14062,0.05797
+3 alto,B,animal,5,0.17188,0.05566
+3 alto,B,animal,6,0.20312,0.05106
+3 alto,B,animal,7,0.23438,0.04681
+3 alto,B,animal,8,0.26562,0.04229
+3 alto,B,animal,9,0.29688,0.03868
+3 alto,B,animal,10,0.32812,0.03476
+3 alto,B,animal,11,0.35938,0.0314
+3 alto,B,animal,12,0.39062,0.02834
+3 alto,B,animal,13,0.42188,0.0262
+3 alto,B,animal,14,0.45312,0.02553
+3 alto,B,animal,15,0.48438,0.02497
+3 alto,B,animal,16,0.51562,0.02505
+3 alto,B,animal,17,0.54688,0.02525
+3 alto,B,animal,18,0.57812,0.02514
+3 alto,B,animal,19,0.60938,0.02504
+3 alto,B,animal,20,0.64062,0.02524
+3 alto,B,animal,21,0.67188,0.02488
+3 alto,B,animal,22,0.70312,0.0241
+3 alto,B,animal,23,0.73438,0.02408
+3 alto,B,animal,24,0.76562,0.02478
+3 alto,B,animal,25,0.79688,0.02248
+3 alto,B,animal,26,0.82812,0.01966
+3 alto,B,animal,27,0.85938,0.01833
+3 alto,B,animal,28,0.89062,0.01851
+3 alto,B,animal,29,0.92188,0.01792
+3 alto,B,animal,30,0.95312,0.01444
+3 alto,B,animal,31,0.98438,0.01269
+3 alto,B,fondo,0,0.01562,0.06421
+3 alto,B,fondo,1,0.04688,0.05507
+3 alto,B,fondo,2,0.07812,0.04862
+3 alto,B,fondo,3,0.10938,0.04663
+3 alto,B,fondo,4,0.14062,0.04745
+3 alto,B,fondo,5,0.17188,0.04259
+3 alto,B,fondo,6,0.20312,0.04113
+3 alto,B,fondo,7,0.23438,0.03829
+3 alto,B,fondo,8,0.26562,0.03614
+3 alto,B,fondo,9,0.29688,0.03452
+3 alto,B,fondo,10,0.32812,0.0325
+3 alto,B,fondo,11,0.35938,0.03047
+3 alto,B,fondo,12,0.39062,0.02845
+3 alto,B,fondo,13,0.42188,0.02718
+3 alto,B,fondo,14,0.45312,0.02659
+3 alto,B,fondo,15,0.48438,0.02632
+3 alto,B,fondo,16,0.51562,0.02607
+3 alto,B,fondo,17,0.54688,0.02477
+3 alto,B,fondo,18,0.57812,0.02353
+3 alto,B,fondo,19,0.60938,0.02209
+3 alto,B,fondo,20,0.64062,0.02227
+3 alto,B,fondo,21,0.67188,0.02332
+3 alto,B,fondo,22,0.70312,0.02264
+3 alto,B,fondo,23,0.73438,0.02074
+3 alto,B,fondo,24,0.76562,0.0181
+3 alto,B,fondo,25,0.79688,0.01924
+3 alto,B,fondo,26,0.82812,0.01527
+3 alto,B,fondo,27,0.85938,0.01372
+3 alto,B,fondo,28,0.89062,0.01487
+3 alto,B,fondo,29,0.92188,0.01747
+3 alto,B,fondo,30,0.95312,0.02514
+3 alto,B,fondo,31,0.98438,0.06458
+3 alto,H,animal,0,0.01562,0.08616
+3 alto,H,animal,1,0.04688,0.09826
+3 alto,H,animal,2,0.07812,0.19152
+3 alto,H,animal,3,0.10938,0.10903
+3 alto,H,animal,4,0.14062,0.04562
+3 alto,H,animal,5,0.17188,0.03918
+3 alto,H,animal,6,0.20312,0.03138
+3 alto,H,animal,7,0.23438,0.01119
+3 alto,H,animal,8,0.26562,0.01015
+3 alto,H,animal,9,0.29688,0.0052
+3 alto,H,animal,10,0.32812,0.0025
+3 alto,H,animal,11,0.35938,0.00484
+3 alto,H,animal,12,0.39062,0.00253
+3 alto,H,animal,13,0.42188,0.01441
+3 alto,H,animal,14,0.45312,0.01089
+3 alto,H,animal,15,0.48438,0.00436
+3 alto,H,animal,16,0.51562,0.01839
+3 alto,H,animal,17,0.54688,0.02452
+3 alto,H,animal,18,0.57812,0.03415
+3 alto,H,animal,19,0.60938,0.04202
+3 alto,H,animal,20,0.64062,0.02749
+3 alto,H,animal,21,0.67188,0.02665
+3 alto,H,animal,22,0.70312,0.03091
+3 alto,H,animal,23,0.73438,0.01562
+3 alto,H,animal,24,0.76562,0.01242
+3 alto,H,animal,25,0.79688,0.011
+3 alto,H,animal,26,0.82812,0.00805
+3 alto,H,animal,27,0.85938,0.01122
+3 alto,H,animal,28,0.89062,0.00855
+3 alto,H,animal,29,0.92188,0.01662
+3 alto,H,animal,30,0.95312,0.02425
+3 alto,H,animal,31,0.98438,0.02093
+3 alto,H,fondo,0,0.01562,0.10441
+3 alto,H,fondo,1,0.04688,0.07122
+3 alto,H,fondo,2,0.07812,0.13635
+3 alto,H,fondo,3,0.10938,0.08557
+3 alto,H,fondo,4,0.14062,0.06111
+3 alto,H,fondo,5,0.17188,0.0617
+3 alto,H,fondo,6,0.20312,0.07982
+3 alto,H,fondo,7,0.23438,0.05711
+3 alto,H,fondo,8,0.26562,0.04825
+3 alto,H,fondo,9,0.29688,0.0272
+3 alto,H,fondo,10,0.32812,0.01176
+3 alto,H,fondo,11,0.35938,0.00863
+3 alto,H,fondo,12,0.39062,0.00632
+3 alto,H,fondo,13,0.42188,0.01419
+3 alto,H,fondo,14,0.45312,0.01137
+3 alto,H,fondo,15,0.48438,0.00801
+3 alto,H,fondo,16,0.51562,0.01768
+3 alto,H,fondo,17,0.54688,0.0235
+3 alto,H,fondo,18,0.57812,0.03882
+3 alto,H,fondo,19,0.60938,0.02898
+3 alto,H,fondo,20,0.64062,0.0158
+3 alto,H,fondo,21,0.67188,0.01257
+3 alto,H,fondo,22,0.70312,0.00788
+3 alto,H,fondo,23,0.73438,0.00364
+3 alto,H,fondo,24,0.76562,0.00377
+3 alto,H,fondo,25,0.79688,0.00223
+3 alto,H,fondo,26,0.82812,0.00236
+3 alto,H,fondo,27,0.85938,0.0036
+3 alto,H,fondo,28,0.89062,0.00293
+3 alto,H,fondo,29,0.92188,0.0101
+3 alto,H,fondo,30,0.95312,0.01268
+3 alto,H,fondo,31,0.98438,0.02042
+3 alto,S,animal,0,0.01562,0.09865
+3 alto,S,animal,1,0.04688,0.10351
+3 alto,S,animal,2,0.07812,0.0969
+3 alto,S,animal,3,0.10938,0.08719
+3 alto,S,animal,4,0.14062,0.07609
+3 alto,S,animal,5,0.17188,0.0676
+3 alto,S,animal,6,0.20312,0.06013
+3 alto,S,animal,7,0.23438,0.05022
+3 alto,S,animal,8,0.26562,0.04681
+3 alto,S,animal,9,0.29688,0.03899
+3 alto,S,animal,10,0.32812,0.0335
+3 alto,S,animal,11,0.35938,0.02747
+3 alto,S,animal,12,0.39062,0.02566
+3 alto,S,animal,13,0.42188,0.02188
+3 alto,S,animal,14,0.45312,0.01961
+3 alto,S,animal,15,0.48438,0.01473
+3 alto,S,animal,16,0.51562,0.01862
+3 alto,S,animal,17,0.54688,0.0143
+3 alto,S,animal,18,0.57812,0.01259
+3 alto,S,animal,19,0.60938,0.01126
+3 alto,S,animal,20,0.64062,0.01058
+3 alto,S,animal,21,0.67188,0.00955
+3 alto,S,animal,22,0.70312,0.00873
+3 alto,S,animal,23,0.73438,0.00722
+3 alto,S,animal,24,0.76562,0.00741
+3 alto,S,animal,25,0.79688,0.006
+3 alto,S,animal,26,0.82812,0.00555
+3 alto,S,animal,27,0.85938,0.00445
+3 alto,S,animal,28,0.89062,0.00367
+3 alto,S,animal,29,0.92188,0.00276
+3 alto,S,animal,30,0.95312,0.00206
+3 alto,S,animal,31,0.98438,0.00631
+3 alto,S,fondo,0,0.01562,0.12274
+3 alto,S,fondo,1,0.04688,0.04962
+3 alto,S,fondo,2,0.07812,0.05236
+3 alto,S,fondo,3,0.10938,0.05221
+3 alto,S,fondo,4,0.14062,0.05506
+3 alto,S,fondo,5,0.17188,0.04575
+3 alto,S,fondo,6,0.20312,0.0439
+3 alto,S,fondo,7,0.23438,0.0417
+3 alto,S,fondo,8,0.26562,0.04287
+3 alto,S,fondo,9,0.29688,0.03938
+3 alto,S,fondo,10,0.32812,0.03634
+3 alto,S,fondo,11,0.35938,0.03333
+3 alto,S,fondo,12,0.39062,0.03399
+3 alto,S,fondo,13,0.42188,0.03207
+3 alto,S,fondo,14,0.45312,0.03245
+3 alto,S,fondo,15,0.48438,0.02681
+3 alto,S,fondo,16,0.51562,0.03233
+3 alto,S,fondo,17,0.54688,0.02791
+3 alto,S,fondo,18,0.57812,0.02555
+3 alto,S,fondo,19,0.60938,0.02081
+3 alto,S,fondo,20,0.64062,0.01825
+3 alto,S,fondo,21,0.67188,0.01692
+3 alto,S,fondo,22,0.70312,0.01534
+3 alto,S,fondo,23,0.73438,0.01256
+3 alto,S,fondo,24,0.76562,0.01317
+3 alto,S,fondo,25,0.79688,0.01186
+3 alto,S,fondo,26,0.82812,0.01057
+3 alto,S,fondo,27,0.85938,0.00893
+3 alto,S,fondo,28,0.89062,0.00831
+3 alto,S,fondo,29,0.92188,0.00848
+3 alto,S,fondo,30,0.95312,0.00788
+3 alto,S,fondo,31,0.98438,0.02057
+3 alto,V,animal,0,0.01562,0.01165
+3 alto,V,animal,1,0.04688,0.02078
+3 alto,V,animal,2,0.07812,0.03328
+3 alto,V,animal,3,0.10938,0.04448
+3 alto,V,animal,4,0.14062,0.04788
+3 alto,V,animal,5,0.17188,0.04876
+3 alto,V,animal,6,0.20312,0.04584
+3 alto,V,animal,7,0.23438,0.04222
+3 alto,V,animal,8,0.26562,0.0387
+3 alto,V,animal,9,0.29688,0.0355
+3 alto,V,animal,10,0.32812,0.03283
+3 alto,V,animal,11,0.35938,0.03065
+3 alto,V,animal,12,0.39062,0.02845
+3 alto,V,animal,13,0.42188,0.02732
+3 alto,V,animal,14,0.45312,0.02658
+3 alto,V,animal,15,0.48438,0.02643
+3 alto,V,animal,16,0.51562,0.0267
+3 alto,V,animal,17,0.54688,0.02707
+3 alto,V,animal,18,0.57812,0.02801
+3 alto,V,animal,19,0.60938,0.02896
+3 alto,V,animal,20,0.64062,0.02918
+3 alto,V,animal,21,0.67188,0.03021
+3 alto,V,animal,22,0.70312,0.03165
+3 alto,V,animal,23,0.73438,0.03245
+3 alto,V,animal,24,0.76562,0.03306
+3 alto,V,animal,25,0.79688,0.03177
+3 alto,V,animal,26,0.82812,0.03057
+3 alto,V,animal,27,0.85938,0.02826
+3 alto,V,animal,28,0.89062,0.02585
+3 alto,V,animal,29,0.92188,0.02574
+3 alto,V,animal,30,0.95312,0.0235
+3 alto,V,animal,31,0.98438,0.02565
+3 alto,V,fondo,0,0.01562,0.028
+3 alto,V,fondo,1,0.04688,0.0266
+3 alto,V,fondo,2,0.07812,0.02947
+3 alto,V,fondo,3,0.10938,0.03
+3 alto,V,fondo,4,0.14062,0.0263
+3 alto,V,fondo,5,0.17188,0.02768
+3 alto,V,fondo,6,0.20312,0.02641
+3 alto,V,fondo,7,0.23438,0.0277
+3 alto,V,fondo,8,0.26562,0.02671
+3 alto,V,fondo,9,0.29688,0.02787
+3 alto,V,fondo,10,0.32812,0.02847
+3 alto,V,fondo,11,0.35938,0.02548
+3 alto,V,fondo,12,0.39062,0.02512
+3 alto,V,fondo,13,0.42188,0.02612
+3 alto,V,fondo,14,0.45312,0.0265
+3 alto,V,fondo,15,0.48438,0.02578
+3 alto,V,fondo,16,0.51562,0.02537
+3 alto,V,fondo,17,0.54688,0.0275
+3 alto,V,fondo,18,0.57812,0.03141
+3 alto,V,fondo,19,0.60938,0.03262
+3 alto,V,fondo,20,0.64062,0.03331
+3 alto,V,fondo,21,0.67188,0.0337
+3 alto,V,fondo,22,0.70312,0.03384
+3 alto,V,fondo,23,0.73438,0.03372
+3 alto,V,fondo,24,0.76562,0.03182
+3 alto,V,fondo,25,0.79688,0.03209
+3 alto,V,fondo,26,0.82812,0.02693
+3 alto,V,fondo,27,0.85938,0.02845
+3 alto,V,fondo,28,0.89062,0.02907
+3 alto,V,fondo,29,0.92188,0.03075
+3 alto,V,fondo,30,0.95312,0.03752
+3 alto,V,fondo,31,0.98438,0.09768
+3 alto,L,animal,0,1.5625,0.02814
+3 alto,L,animal,1,4.6875,0.0379
+3 alto,L,animal,2,7.8125,0.03981
+3 alto,L,animal,3,10.9375,0.04294
+3 alto,L,animal,4,14.0625,0.04624
+3 alto,L,animal,5,17.1875,0.04594
+3 alto,L,animal,6,20.3125,0.04344
+3 alto,L,animal,7,23.4375,0.04023
+3 alto,L,animal,8,26.5625,0.03751
+3 alto,L,animal,9,29.6875,0.03499
+3 alto,L,animal,10,32.8125,0.03261
+3 alto,L,animal,11,35.9375,0.03104
+3 alto,L,animal,12,39.0625,0.02986
+3 alto,L,animal,13,42.1875,0.02897
+3 alto,L,animal,14,45.3125,0.02779
+3 alto,L,animal,15,48.4375,0.02667
+3 alto,L,animal,16,51.5625,0.02578
+3 alto,L,animal,17,54.6875,0.02569
+3 alto,L,animal,18,57.8125,0.02669
+3 alto,L,animal,19,60.9375,0.02798
+3 alto,L,animal,20,64.0625,0.0288
+3 alto,L,animal,21,67.1875,0.03014
+3 alto,L,animal,22,70.3125,0.03185
+3 alto,L,animal,23,73.4375,0.03173
+3 alto,L,animal,24,76.5625,0.03155
+3 alto,L,animal,25,79.6875,0.03054
+3 alto,L,animal,26,82.8125,0.02864
+3 alto,L,animal,27,85.9375,0.02556
+3 alto,L,animal,28,89.0625,0.02338
+3 alto,L,animal,29,92.1875,0.02242
+3 alto,L,animal,30,95.3125,0.01847
+3 alto,L,animal,31,98.4375,0.0167
+3 alto,L,fondo,0,1.5625,0.05169
+3 alto,L,fondo,1,4.6875,0.04068
+3 alto,L,fondo,2,7.8125,0.02578
+3 alto,L,fondo,3,10.9375,0.02608
+3 alto,L,fondo,4,14.0625,0.02454
+3 alto,L,fondo,5,17.1875,0.02526
+3 alto,L,fondo,6,20.3125,0.02379
+3 alto,L,fondo,7,23.4375,0.02502
+3 alto,L,fondo,8,26.5625,0.02703
+3 alto,L,fondo,9,29.6875,0.02953
+3 alto,L,fondo,10,32.8125,0.03058
+3 alto,L,fondo,11,35.9375,0.02879
+3 alto,L,fondo,12,39.0625,0.02719
+3 alto,L,fondo,13,42.1875,0.02624
+3 alto,L,fondo,14,45.3125,0.02571
+3 alto,L,fondo,15,48.4375,0.02604
+3 alto,L,fondo,16,51.5625,0.02704
+3 alto,L,fondo,17,54.6875,0.02995
+3 alto,L,fondo,18,57.8125,0.03212
+3 alto,L,fondo,19,60.9375,0.03318
+3 alto,L,fondo,20,64.0625,0.03434
+3 alto,L,fondo,21,67.1875,0.0348
+3 alto,L,fondo,22,70.3125,0.03416
+3 alto,L,fondo,23,73.4375,0.03463
+3 alto,L,fondo,24,76.5625,0.03334
+3 alto,L,fondo,25,79.6875,0.03037
+3 alto,L,fondo,26,82.8125,0.02739
+3 alto,L,fondo,27,85.9375,0.02661
+3 alto,L,fondo,28,89.0625,0.02693
+3 alto,L,fondo,29,92.1875,0.02489
+3 alto,L,fondo,30,95.3125,0.03525
+3 alto,L,fondo,31,98.4375,0.07103
+3 alto,a,animal,0,-77.5,0.0
+3 alto,a,animal,1,-72.5,0.0
+3 alto,a,animal,2,-67.5,0.0
+3 alto,a,animal,3,-62.5,0.0
+3 alto,a,animal,4,-57.5,0.0
+3 alto,a,animal,5,-52.5,0.0
+3 alto,a,animal,6,-47.5,0.0
+3 alto,a,animal,7,-42.5,0.0
+3 alto,a,animal,8,-37.5,0.0
+3 alto,a,animal,9,-32.5,0.0
+3 alto,a,animal,10,-27.5,2e-05
+3 alto,a,animal,11,-22.5,7e-05
+3 alto,a,animal,12,-17.5,0.00046
+3 alto,a,animal,13,-12.5,0.00287
+3 alto,a,animal,14,-7.5,0.02167
+3 alto,a,animal,15,-2.5,0.31532
+3 alto,a,animal,16,2.5,0.3885
+3 alto,a,animal,17,7.5,0.14955
+3 alto,a,animal,18,12.5,0.0637
+3 alto,a,animal,19,17.5,0.03318
+3 alto,a,animal,20,22.5,0.0174
+3 alto,a,animal,21,27.5,0.00505
+3 alto,a,animal,22,32.5,0.00172
+3 alto,a,animal,23,37.5,0.00039
+3 alto,a,animal,24,42.5,9e-05
+3 alto,a,animal,25,47.5,2e-05
+3 alto,a,animal,26,52.5,1e-05
+3 alto,a,animal,27,57.5,0.0
+3 alto,a,animal,28,62.5,0.0
+3 alto,a,animal,29,67.5,0.0
+3 alto,a,animal,30,72.5,0.0
+3 alto,a,animal,31,77.5,0.0
+3 alto,a,fondo,0,-77.5,0.0
+3 alto,a,fondo,1,-72.5,0.0
+3 alto,a,fondo,2,-67.5,0.0
+3 alto,a,fondo,3,-62.5,0.0
+3 alto,a,fondo,4,-57.5,1e-05
+3 alto,a,fondo,5,-52.5,5e-05
+3 alto,a,fondo,6,-47.5,0.00034
+3 alto,a,fondo,7,-42.5,0.00195
+3 alto,a,fondo,8,-37.5,0.00831
+3 alto,a,fondo,9,-32.5,0.01853
+3 alto,a,fondo,10,-27.5,0.02986
+3 alto,a,fondo,11,-22.5,0.04034
+3 alto,a,fondo,12,-17.5,0.04172
+3 alto,a,fondo,13,-12.5,0.05102
+3 alto,a,fondo,14,-7.5,0.072
+3 alto,a,fondo,15,-2.5,0.30965
+3 alto,a,fondo,16,2.5,0.22602
+3 alto,a,fondo,17,7.5,0.10955
+3 alto,a,fondo,18,12.5,0.03694
+3 alto,a,fondo,19,17.5,0.01903
+3 alto,a,fondo,20,22.5,0.00679
+3 alto,a,fondo,21,27.5,0.00393
+3 alto,a,fondo,22,32.5,0.00383
+3 alto,a,fondo,23,37.5,0.00443
+3 alto,a,fondo,24,42.5,0.00342
+3 alto,a,fondo,25,47.5,0.00223
+3 alto,a,fondo,26,52.5,0.0017
+3 alto,a,fondo,27,57.5,0.00183
+3 alto,a,fondo,28,62.5,0.00373
+3 alto,a,fondo,29,67.5,0.00201
+3 alto,a,fondo,30,72.5,0.00073
+3 alto,a,fondo,31,77.5,5e-05
+3 alto,b,animal,0,-77.5,0.0
+3 alto,b,animal,1,-72.5,0.0
+3 alto,b,animal,2,-67.5,0.0
+3 alto,b,animal,3,-62.5,0.0
+3 alto,b,animal,4,-57.5,0.0
+3 alto,b,animal,5,-52.5,0.0
+3 alto,b,animal,6,-47.5,0.0
+3 alto,b,animal,7,-42.5,0.0
+3 alto,b,animal,8,-37.5,3e-05
+3 alto,b,animal,9,-32.5,0.00042
+3 alto,b,animal,10,-27.5,0.00136
+3 alto,b,animal,11,-22.5,0.00263
+3 alto,b,animal,12,-17.5,0.00821
+3 alto,b,animal,13,-12.5,0.02012
+3 alto,b,animal,14,-7.5,0.07437
+3 alto,b,animal,15,-2.5,0.20174
+3 alto,b,animal,16,2.5,0.2953
+3 alto,b,animal,17,7.5,0.14969
+3 alto,b,animal,18,12.5,0.08766
+3 alto,b,animal,19,17.5,0.05445
+3 alto,b,animal,20,22.5,0.03712
+3 alto,b,animal,21,27.5,0.02405
+3 alto,b,animal,22,32.5,0.01795
+3 alto,b,animal,23,37.5,0.01173
+3 alto,b,animal,24,42.5,0.00542
+3 alto,b,animal,25,47.5,0.00292
+3 alto,b,animal,26,52.5,0.00215
+3 alto,b,animal,27,57.5,0.00171
+3 alto,b,animal,28,62.5,0.0008
+3 alto,b,animal,29,67.5,0.00015
+3 alto,b,animal,30,72.5,0.0
+3 alto,b,animal,31,77.5,0.0
+3 alto,b,fondo,0,-77.5,0.0
+3 alto,b,fondo,1,-72.5,0.0
+3 alto,b,fondo,2,-67.5,0.0
+3 alto,b,fondo,3,-62.5,0.0
+3 alto,b,fondo,4,-57.5,5e-05
+3 alto,b,fondo,5,-52.5,0.00034
+3 alto,b,fondo,6,-47.5,0.00021
+3 alto,b,fondo,7,-42.5,0.00083
+3 alto,b,fondo,8,-37.5,0.00262
+3 alto,b,fondo,9,-32.5,0.00501
+3 alto,b,fondo,10,-27.5,0.00382
+3 alto,b,fondo,11,-22.5,0.00348
+3 alto,b,fondo,12,-17.5,0.00871
+3 alto,b,fondo,13,-12.5,0.01532
+3 alto,b,fondo,14,-7.5,0.03342
+3 alto,b,fondo,15,-2.5,0.11622
+3 alto,b,fondo,16,2.5,0.24618
+3 alto,b,fondo,17,7.5,0.12493
+3 alto,b,fondo,18,12.5,0.09926
+3 alto,b,fondo,19,17.5,0.07298
+3 alto,b,fondo,20,22.5,0.06291
+3 alto,b,fondo,21,27.5,0.04521
+3 alto,b,fondo,22,32.5,0.04369
+3 alto,b,fondo,23,37.5,0.03819
+3 alto,b,fondo,24,42.5,0.02916
+3 alto,b,fondo,25,47.5,0.02135
+3 alto,b,fondo,26,52.5,0.01082
+3 alto,b,fondo,27,57.5,0.00474
+3 alto,b,fondo,28,62.5,0.00297
+3 alto,b,fondo,29,67.5,0.00512
+3 alto,b,fondo,30,72.5,0.00137
+3 alto,b,fondo,31,77.5,0.00107
+todos,R,animal,0,0.01562,0.01458
+todos,R,animal,1,0.04688,0.02233
+todos,R,animal,2,0.07812,0.02921
+todos,R,animal,3,0.10938,0.03285
+todos,R,animal,4,0.14062,0.03475
+todos,R,animal,5,0.17188,0.03506
+todos,R,animal,6,0.20312,0.03378
+todos,R,animal,7,0.23438,0.03289
+todos,R,animal,8,0.26562,0.03245
+todos,R,animal,9,0.29688,0.03283
+todos,R,animal,10,0.32812,0.03331
+todos,R,animal,11,0.35938,0.03383
+todos,R,animal,12,0.39062,0.03406
+todos,R,animal,13,0.42188,0.03474
+todos,R,animal,14,0.45312,0.03543
+todos,R,animal,15,0.48438,0.03611
+todos,R,animal,16,0.51562,0.0369
+todos,R,animal,17,0.54688,0.03794
+todos,R,animal,18,0.57812,0.03885
+todos,R,animal,19,0.60938,0.03887
+todos,R,animal,20,0.64062,0.03786
+todos,R,animal,21,0.67188,0.03694
+todos,R,animal,22,0.70312,0.03603
+todos,R,animal,23,0.73438,0.03457
+todos,R,animal,24,0.76562,0.03272
+todos,R,animal,25,0.79688,0.03046
+todos,R,animal,26,0.82812,0.02842
+todos,R,animal,27,0.85938,0.02527
+todos,R,animal,28,0.89062,0.02264
+todos,R,animal,29,0.92188,0.01879
+todos,R,animal,30,0.95312,0.01608
+todos,R,animal,31,0.98438,0.01943
+todos,R,fondo,0,0.01562,0.03011
+todos,R,fondo,1,0.04688,0.02613
+todos,R,fondo,2,0.07812,0.02847
+todos,R,fondo,3,0.10938,0.03105
+todos,R,fondo,4,0.14062,0.02994
+todos,R,fondo,5,0.17188,0.0323
+todos,R,fondo,6,0.20312,0.03245
+todos,R,fondo,7,0.23438,0.03446
+todos,R,fondo,8,0.26562,0.03537
+todos,R,fondo,9,0.29688,0.03742
+todos,R,fondo,10,0.32812,0.03844
+todos,R,fondo,11,0.35938,0.03786
+todos,R,fondo,12,0.39062,0.0376
+todos,R,fondo,13,0.42188,0.0388
+todos,R,fondo,14,0.45312,0.03857
+todos,R,fondo,15,0.48438,0.03669
+todos,R,fondo,16,0.51562,0.03505
+todos,R,fondo,17,0.54688,0.0346
+todos,R,fondo,18,0.57812,0.03462
+todos,R,fondo,19,0.60938,0.03435
+todos,R,fondo,20,0.64062,0.03292
+todos,R,fondo,21,0.67188,0.03211
+todos,R,fondo,22,0.70312,0.03036
+todos,R,fondo,23,0.73438,0.03026
+todos,R,fondo,24,0.76562,0.02719
+todos,R,fondo,25,0.79688,0.02335
+todos,R,fondo,26,0.82812,0.02128
+todos,R,fondo,27,0.85938,0.01984
+todos,R,fondo,28,0.89062,0.01928
+todos,R,fondo,29,0.92188,0.01692
+todos,R,fondo,30,0.95312,0.01786
+todos,R,fondo,31,0.98438,0.04434
+todos,G,animal,0,0.01562,0.01789
+todos,G,animal,1,0.04688,0.02746
+todos,G,animal,2,0.07812,0.03689
+todos,G,animal,3,0.10938,0.04325
+todos,G,animal,4,0.14062,0.04448
+todos,G,animal,5,0.17188,0.04453
+todos,G,animal,6,0.20312,0.04299
+todos,G,animal,7,0.23438,0.04206
+todos,G,animal,8,0.26562,0.04073
+todos,G,animal,9,0.29688,0.03882
+todos,G,animal,10,0.32812,0.03816
+todos,G,animal,11,0.35938,0.03748
+todos,G,animal,12,0.39062,0.03648
+todos,G,animal,13,0.42188,0.03589
+todos,G,animal,14,0.45312,0.03577
+todos,G,animal,15,0.48438,0.0358
+todos,G,animal,16,0.51562,0.03573
+todos,G,animal,17,0.54688,0.035
+todos,G,animal,18,0.57812,0.03441
+todos,G,animal,19,0.60938,0.03349
+todos,G,animal,20,0.64062,0.03207
+todos,G,animal,21,0.67188,0.03065
+todos,G,animal,22,0.70312,0.02916
+todos,G,animal,23,0.73438,0.02791
+todos,G,animal,24,0.76562,0.02595
+todos,G,animal,25,0.79688,0.02336
+todos,G,animal,26,0.82812,0.02107
+todos,G,animal,27,0.85938,0.01795
+todos,G,animal,28,0.89062,0.01599
+todos,G,animal,29,0.92188,0.0141
+todos,G,animal,30,0.95312,0.01123
+todos,G,animal,31,0.98438,0.01328
+todos,G,fondo,0,0.01562,0.03159
+todos,G,fondo,1,0.04688,0.03227
+todos,G,fondo,2,0.07812,0.03084
+todos,G,fondo,3,0.10938,0.03306
+todos,G,fondo,4,0.14062,0.03256
+todos,G,fondo,5,0.17188,0.03341
+todos,G,fondo,6,0.20312,0.03385
+todos,G,fondo,7,0.23438,0.03532
+todos,G,fondo,8,0.26562,0.03706
+todos,G,fondo,9,0.29688,0.03891
+todos,G,fondo,10,0.32812,0.04039
+todos,G,fondo,11,0.35938,0.04062
+todos,G,fondo,12,0.39062,0.04025
+todos,G,fondo,13,0.42188,0.0392
+todos,G,fondo,14,0.45312,0.03846
+todos,G,fondo,15,0.48438,0.03864
+todos,G,fondo,16,0.51562,0.03883
+todos,G,fondo,17,0.54688,0.03594
+todos,G,fondo,18,0.57812,0.03561
+todos,G,fondo,19,0.60938,0.0344
+todos,G,fondo,20,0.64062,0.03281
+todos,G,fondo,21,0.67188,0.03155
+todos,G,fondo,22,0.70312,0.0289
+todos,G,fondo,23,0.73438,0.02575
+todos,G,fondo,24,0.76562,0.02209
+todos,G,fondo,25,0.79688,0.01893
+todos,G,fondo,26,0.82812,0.01986
+todos,G,fondo,27,0.85938,0.01727
+todos,G,fondo,28,0.89062,0.01511
+todos,G,fondo,29,0.92188,0.01373
+todos,G,fondo,30,0.95312,0.01517
+todos,G,fondo,31,0.98438,0.03761
+todos,B,animal,0,0.01562,0.0302
+todos,B,animal,1,0.04688,0.04101
+todos,B,animal,2,0.07812,0.04809
+todos,B,animal,3,0.10938,0.05092
+todos,B,animal,4,0.14062,0.05192
+todos,B,animal,5,0.17188,0.05012
+todos,B,animal,6,0.20312,0.04733
+todos,B,animal,7,0.23438,0.04501
+todos,B,animal,8,0.26562,0.04279
+todos,B,animal,9,0.29688,0.04099
+todos,B,animal,10,0.32812,0.03899
+todos,B,animal,11,0.35938,0.03694
+todos,B,animal,12,0.39062,0.03535
+todos,B,animal,13,0.42188,0.03425
+todos,B,animal,14,0.45312,0.03355
+todos,B,animal,15,0.48438,0.03276
+todos,B,animal,16,0.51562,0.03184
+todos,B,animal,17,0.54688,0.03045
+todos,B,animal,18,0.57812,0.02898
+todos,B,animal,19,0.60938,0.02765
+todos,B,animal,20,0.64062,0.02641
+todos,B,animal,21,0.67188,0.02459
+todos,B,animal,22,0.70312,0.02276
+todos,B,animal,23,0.73438,0.02209
+todos,B,animal,24,0.76562,0.02144
+todos,B,animal,25,0.79688,0.01961
+todos,B,animal,26,0.82812,0.01766
+todos,B,animal,27,0.85938,0.01579
+todos,B,animal,28,0.89062,0.01475
+todos,B,animal,29,0.92188,0.013
+todos,B,animal,30,0.95312,0.01039
+todos,B,animal,31,0.98438,0.01238
+todos,B,fondo,0,0.01562,0.05747
+todos,B,fondo,1,0.04688,0.04299
+todos,B,fondo,2,0.07812,0.04337
+todos,B,fondo,3,0.10938,0.04431
+todos,B,fondo,4,0.14062,0.04496
+todos,B,fondo,5,0.17188,0.04429
+todos,B,fondo,6,0.20312,0.04493
+todos,B,fondo,7,0.23438,0.04346
+todos,B,fondo,8,0.26562,0.04243
+todos,B,fondo,9,0.29688,0.04288
+todos,B,fondo,10,0.32812,0.04041
+todos,B,fondo,11,0.35938,0.03885
+todos,B,fondo,12,0.39062,0.03743
+todos,B,fondo,13,0.42188,0.03561
+todos,B,fondo,14,0.45312,0.03501
+todos,B,fondo,15,0.48438,0.03322
+todos,B,fondo,16,0.51562,0.03078
+todos,B,fondo,17,0.54688,0.02859
+todos,B,fondo,18,0.57812,0.0266
+todos,B,fondo,19,0.60938,0.02445
+todos,B,fondo,20,0.64062,0.02264
+todos,B,fondo,21,0.67188,0.02181
+todos,B,fondo,22,0.70312,0.02009
+todos,B,fondo,23,0.73438,0.01848
+todos,B,fondo,24,0.76562,0.01661
+todos,B,fondo,25,0.79688,0.01551
+todos,B,fondo,26,0.82812,0.01512
+todos,B,fondo,27,0.85938,0.01329
+todos,B,fondo,28,0.89062,0.01212
+todos,B,fondo,29,0.92188,0.01174
+todos,B,fondo,30,0.95312,0.01427
+todos,B,fondo,31,0.98438,0.03627
+todos,H,animal,0,0.01562,0.09368
+todos,H,animal,1,0.04688,0.12051
+todos,H,animal,2,0.07812,0.24239
+todos,H,animal,3,0.10938,0.12719
+todos,H,animal,4,0.14062,0.0414
+todos,H,animal,5,0.17188,0.03226
+todos,H,animal,6,0.20312,0.02405
+todos,H,animal,7,0.23438,0.00802
+todos,H,animal,8,0.26562,0.00812
+todos,H,animal,9,0.29688,0.0037
+todos,H,animal,10,0.32812,0.00197
+todos,H,animal,11,0.35938,0.00372
+todos,H,animal,12,0.39062,0.00197
+todos,H,animal,13,0.42188,0.01202
+todos,H,animal,14,0.45312,0.00871
+todos,H,animal,15,0.48438,0.00321
+todos,H,animal,16,0.51562,0.01115
+todos,H,animal,17,0.54688,0.01774
+todos,H,animal,18,0.57812,0.02879
+todos,H,animal,19,0.60938,0.03314
+todos,H,animal,20,0.64062,0.02124
+todos,H,animal,21,0.67188,0.02252
+todos,H,animal,22,0.70312,0.02479
+todos,H,animal,23,0.73438,0.01229
+todos,H,animal,24,0.76562,0.01023
+todos,H,animal,25,0.79688,0.00827
+todos,H,animal,26,0.82812,0.00589
+todos,H,animal,27,0.85938,0.00834
+todos,H,animal,28,0.89062,0.00645
+todos,H,animal,29,0.92188,0.01601
+todos,H,animal,30,0.95312,0.02066
+todos,H,animal,31,0.98438,0.01957
+todos,H,fondo,0,0.01562,0.09699
+todos,H,fondo,1,0.04688,0.07953
+todos,H,fondo,2,0.07812,0.13376
+todos,H,fondo,3,0.10938,0.10539
+todos,H,fondo,4,0.14062,0.06243
+todos,H,fondo,5,0.17188,0.05686
+todos,H,fondo,6,0.20312,0.06266
+todos,H,fondo,7,0.23438,0.04131
+todos,H,fondo,8,0.26562,0.03492
+todos,H,fondo,9,0.29688,0.02045
+todos,H,fondo,10,0.32812,0.01025
+todos,H,fondo,11,0.35938,0.00881
+todos,H,fondo,12,0.39062,0.00585
+todos,H,fondo,13,0.42188,0.01165
+todos,H,fondo,14,0.45312,0.01054
+todos,H,fondo,15,0.48438,0.00672
+todos,H,fondo,16,0.51562,0.01728
+todos,H,fondo,17,0.54688,0.02564
+todos,H,fondo,18,0.57812,0.04289
+todos,H,fondo,19,0.60938,0.0367
+todos,H,fondo,20,0.64062,0.0216
+todos,H,fondo,21,0.67188,0.0151
+todos,H,fondo,22,0.70312,0.01312
+todos,H,fondo,23,0.73438,0.00731
+todos,H,fondo,24,0.76562,0.0064
+todos,H,fondo,25,0.79688,0.0046
+todos,H,fondo,26,0.82812,0.00315
+todos,H,fondo,27,0.85938,0.00445
+todos,H,fondo,28,0.89062,0.00398
+todos,H,fondo,29,0.92188,0.01158
+todos,H,fondo,30,0.95312,0.01527
+todos,H,fondo,31,0.98438,0.02282
+todos,S,animal,0,0.01562,0.10474
+todos,S,animal,1,0.04688,0.09528
+todos,S,animal,2,0.07812,0.08579
+todos,S,animal,3,0.10938,0.07694
+todos,S,animal,4,0.14062,0.06765
+todos,S,animal,5,0.17188,0.05985
+todos,S,animal,6,0.20312,0.05336
+todos,S,animal,7,0.23438,0.04571
+todos,S,animal,8,0.26562,0.04297
+todos,S,animal,9,0.29688,0.03722
+todos,S,animal,10,0.32812,0.03373
+todos,S,animal,11,0.35938,0.02989
+todos,S,animal,12,0.39062,0.02882
+todos,S,animal,13,0.42188,0.02563
+todos,S,animal,14,0.45312,0.02381
+todos,S,animal,15,0.48438,0.0196
+todos,S,animal,16,0.51562,0.02371
+todos,S,animal,17,0.54688,0.0191
+todos,S,animal,18,0.57812,0.01742
+todos,S,animal,19,0.60938,0.01574
+todos,S,animal,20,0.64062,0.01496
+todos,S,animal,21,0.67188,0.0134
+todos,S,animal,22,0.70312,0.0118
+todos,S,animal,23,0.73438,0.00961
+todos,S,animal,24,0.76562,0.00927
+todos,S,animal,25,0.79688,0.00726
+todos,S,animal,26,0.82812,0.00629
+todos,S,animal,27,0.85938,0.00485
+todos,S,animal,28,0.89062,0.0039
+todos,S,animal,29,0.92188,0.00287
+todos,S,animal,30,0.95312,0.00214
+todos,S,animal,31,0.98438,0.00668
+todos,S,fondo,0,0.01562,0.10705
+todos,S,fondo,1,0.04688,0.06596
+todos,S,fondo,2,0.07812,0.06136
+todos,S,fondo,3,0.10938,0.06193
+todos,S,fondo,4,0.14062,0.05995
+todos,S,fondo,5,0.17188,0.0528
+todos,S,fondo,6,0.20312,0.04667
+todos,S,fondo,7,0.23438,0.04357
+todos,S,fondo,8,0.26562,0.04212
+todos,S,fondo,9,0.29688,0.03884
+todos,S,fondo,10,0.32812,0.03677
+todos,S,fondo,11,0.35938,0.0344
+todos,S,fondo,12,0.39062,0.03419
+todos,S,fondo,13,0.42188,0.0309
+todos,S,fondo,14,0.45312,0.0294
+todos,S,fondo,15,0.48438,0.02392
+todos,S,fondo,16,0.51562,0.02859
+todos,S,fondo,17,0.54688,0.02308
+todos,S,fondo,18,0.57812,0.02143
+todos,S,fondo,19,0.60938,0.0197
+todos,S,fondo,20,0.64062,0.01789
+todos,S,fondo,21,0.67188,0.01679
+todos,S,fondo,22,0.70312,0.01397
+todos,S,fondo,23,0.73438,0.01131
+todos,S,fondo,24,0.76562,0.0114
+todos,S,fondo,25,0.79688,0.00979
+todos,S,fondo,26,0.82812,0.00877
+todos,S,fondo,27,0.85938,0.00728
+todos,S,fondo,28,0.89062,0.00694
+todos,S,fondo,29,0.92188,0.00697
+todos,S,fondo,30,0.95312,0.00657
+todos,S,fondo,31,0.98438,0.01968
+todos,V,animal,0,0.01562,0.01131
+todos,V,animal,1,0.04688,0.01936
+todos,V,animal,2,0.07812,0.02662
+todos,V,animal,3,0.10938,0.03138
+todos,V,animal,4,0.14062,0.03334
+todos,V,animal,5,0.17188,0.03414
+todos,V,animal,6,0.20312,0.03378
+todos,V,animal,7,0.23438,0.03316
+todos,V,animal,8,0.26562,0.03303
+todos,V,animal,9,0.29688,0.03335
+todos,V,animal,10,0.32812,0.03376
+todos,V,animal,11,0.35938,0.03419
+todos,V,animal,12,0.39062,0.03429
+todos,V,animal,13,0.42188,0.03479
+todos,V,animal,14,0.45312,0.03527
+todos,V,animal,15,0.48438,0.03577
+todos,V,animal,16,0.51562,0.03656
+todos,V,animal,17,0.54688,0.03748
+todos,V,animal,18,0.57812,0.03828
+todos,V,animal,19,0.60938,0.03815
+todos,V,animal,20,0.64062,0.03711
+todos,V,animal,21,0.67188,0.03633
+todos,V,animal,22,0.70312,0.03542
+todos,V,animal,23,0.73438,0.03454
+todos,V,animal,24,0.76562,0.03343
+todos,V,animal,25,0.79688,0.03159
+todos,V,animal,26,0.82812,0.02943
+todos,V,animal,27,0.85938,0.02664
+todos,V,animal,28,0.89062,0.02403
+todos,V,animal,29,0.92188,0.02168
+todos,V,animal,30,0.95312,0.0184
+todos,V,animal,31,0.98438,0.02339
+todos,V,fondo,0,0.01562,0.02137
+todos,V,fondo,1,0.04688,0.02031
+todos,V,fondo,2,0.07812,0.02345
+todos,V,fondo,3,0.10938,0.02521
+todos,V,fondo,4,0.14062,0.02517
+todos,V,fondo,5,0.17188,0.02726
+todos,V,fondo,6,0.20312,0.02882
+todos,V,fondo,7,0.23438,0.03082
+todos,V,fondo,8,0.26562,0.03201
+todos,V,fondo,9,0.29688,0.03501
+todos,V,fondo,10,0.32812,0.03638
+todos,V,fondo,11,0.35938,0.03659
+todos,V,fondo,12,0.39062,0.03695
+todos,V,fondo,13,0.42188,0.03825
+todos,V,fondo,14,0.45312,0.03904
+todos,V,fondo,15,0.48438,0.03779
+todos,V,fondo,16,0.51562,0.03684
+todos,V,fondo,17,0.54688,0.03752
+todos,V,fondo,18,0.57812,0.03821
+todos,V,fondo,19,0.60938,0.03788
+todos,V,fondo,20,0.64062,0.03654
+todos,V,fondo,21,0.67188,0.03506
+todos,V,fondo,22,0.70312,0.03355
+todos,V,fondo,23,0.73438,0.03264
+todos,V,fondo,24,0.76562,0.02992
+todos,V,fondo,25,0.79688,0.02662
+todos,V,fondo,26,0.82812,0.02385
+todos,V,fondo,27,0.85938,0.02228
+todos,V,fondo,28,0.89062,0.02182
+todos,V,fondo,29,0.92188,0.01916
+todos,V,fondo,30,0.95312,0.02036
+todos,V,fondo,31,0.98438,0.05333
+todos,L,animal,0,1.5625,0.02675
+todos,L,animal,1,4.6875,0.03134
+todos,L,animal,2,7.8125,0.02941
+todos,L,animal,3,10.9375,0.03128
+todos,L,animal,4,14.0625,0.03338
+todos,L,animal,5,17.1875,0.03456
+todos,L,animal,6,20.3125,0.0351
+todos,L,animal,7,23.4375,0.0351
+todos,L,animal,8,26.5625,0.03535
+todos,L,animal,9,29.6875,0.03556
+todos,L,animal,10,32.8125,0.0356
+todos,L,animal,11,35.9375,0.03558
+todos,L,animal,12,39.0625,0.03532
+todos,L,animal,13,42.1875,0.03544
+todos,L,animal,14,45.3125,0.03545
+todos,L,animal,15,48.4375,0.03583
+todos,L,animal,16,51.5625,0.03656
+todos,L,animal,17,54.6875,0.03723
+todos,L,animal,18,57.8125,0.03691
+todos,L,animal,19,60.9375,0.03645
+todos,L,animal,20,64.0625,0.03607
+todos,L,animal,21,67.1875,0.03513
+todos,L,animal,22,70.3125,0.03378
+todos,L,animal,23,73.4375,0.03241
+todos,L,animal,24,76.5625,0.03132
+todos,L,animal,25,79.6875,0.02886
+todos,L,animal,26,82.8125,0.02594
+todos,L,animal,27,85.9375,0.0229
+todos,L,animal,28,89.0625,0.01956
+todos,L,animal,29,92.1875,0.01727
+todos,L,animal,30,95.3125,0.0136
+todos,L,animal,31,98.4375,0.01496
+todos,L,fondo,0,1.5625,0.03997
+todos,L,fondo,1,4.6875,0.03055
+todos,L,fondo,2,7.8125,0.02233
+todos,L,fondo,3,10.9375,0.02458
+todos,L,fondo,4,14.0625,0.02676
+todos,L,fondo,5,17.1875,0.02755
+todos,L,fondo,6,20.3125,0.02849
+todos,L,fondo,7,23.4375,0.02979
+todos,L,fondo,8,26.5625,0.03162
+todos,L,fondo,9,29.6875,0.03446
+todos,L,fondo,10,32.8125,0.03697
+todos,L,fondo,11,35.9375,0.03851
+todos,L,fondo,12,39.0625,0.03899
+todos,L,fondo,13,42.1875,0.0397
+todos,L,fondo,14,45.3125,0.03977
+todos,L,fondo,15,48.4375,0.03919
+todos,L,fondo,16,51.5625,0.03824
+todos,L,fondo,17,54.6875,0.04037
+todos,L,fondo,18,57.8125,0.0393
+todos,L,fondo,19,60.9375,0.03715
+todos,L,fondo,20,64.0625,0.03624
+todos,L,fondo,21,67.1875,0.03436
+todos,L,fondo,22,70.3125,0.03279
+todos,L,fondo,23,73.4375,0.0304
+todos,L,fondo,24,76.5625,0.02738
+todos,L,fondo,25,79.6875,0.02317
+todos,L,fondo,26,82.8125,0.02047
+todos,L,fondo,27,85.9375,0.02111
+todos,L,fondo,28,89.0625,0.01901
+todos,L,fondo,29,92.1875,0.01509
+todos,L,fondo,30,95.3125,0.01746
+todos,L,fondo,31,98.4375,0.0382
+todos,a,animal,0,-77.5,0.0
+todos,a,animal,1,-72.5,0.0
+todos,a,animal,2,-67.5,0.0
+todos,a,animal,3,-62.5,0.0
+todos,a,animal,4,-57.5,0.0
+todos,a,animal,5,-52.5,0.0
+todos,a,animal,6,-47.5,0.0
+todos,a,animal,7,-42.5,0.0
+todos,a,animal,8,-37.5,0.0
+todos,a,animal,9,-32.5,0.0
+todos,a,animal,10,-27.5,1e-05
+todos,a,animal,11,-22.5,4e-05
+todos,a,animal,12,-17.5,0.00022
+todos,a,animal,13,-12.5,0.00158
+todos,a,animal,14,-7.5,0.01604
+todos,a,animal,15,-2.5,0.27451
+todos,a,animal,16,2.5,0.37424
+todos,a,animal,17,7.5,0.16491
+todos,a,animal,18,12.5,0.08918
+todos,a,animal,19,17.5,0.0446
+todos,a,animal,20,22.5,0.0213
+todos,a,animal,21,27.5,0.00841
+todos,a,animal,22,32.5,0.00376
+todos,a,animal,23,37.5,0.00095
+todos,a,animal,24,42.5,0.00017
+todos,a,animal,25,47.5,4e-05
+todos,a,animal,26,52.5,2e-05
+todos,a,animal,27,57.5,0.0
+todos,a,animal,28,62.5,0.0
+todos,a,animal,29,67.5,0.0
+todos,a,animal,30,72.5,0.0
+todos,a,animal,31,77.5,0.0
+todos,a,fondo,0,-77.5,0.0
+todos,a,fondo,1,-72.5,0.0
+todos,a,fondo,2,-67.5,0.0
+todos,a,fondo,3,-62.5,0.0
+todos,a,fondo,4,-57.5,1e-05
+todos,a,fondo,5,-52.5,3e-05
+todos,a,fondo,6,-47.5,0.00021
+todos,a,fondo,7,-42.5,0.00097
+todos,a,fondo,8,-37.5,0.00369
+todos,a,fondo,9,-32.5,0.00828
+todos,a,fondo,10,-27.5,0.0147
+todos,a,fondo,11,-22.5,0.02291
+todos,a,fondo,12,-17.5,0.03285
+todos,a,fondo,13,-12.5,0.04579
+todos,a,fondo,14,-7.5,0.06825
+todos,a,fondo,15,-2.5,0.3092
+todos,a,fondo,16,2.5,0.26902
+todos,a,fondo,17,7.5,0.10445
+todos,a,fondo,18,12.5,0.04607
+todos,a,fondo,19,17.5,0.02908
+todos,a,fondo,20,22.5,0.01686
+todos,a,fondo,21,27.5,0.00652
+todos,a,fondo,22,32.5,0.00495
+todos,a,fondo,23,37.5,0.00477
+todos,a,fondo,24,42.5,0.00291
+todos,a,fondo,25,47.5,0.00186
+todos,a,fondo,26,52.5,0.00146
+todos,a,fondo,27,57.5,0.0015
+todos,a,fondo,28,62.5,0.00175
+todos,a,fondo,29,67.5,0.00134
+todos,a,fondo,30,72.5,0.00055
+todos,a,fondo,31,77.5,3e-05
+todos,b,animal,0,-77.5,0.0
+todos,b,animal,1,-72.5,0.0
+todos,b,animal,2,-67.5,0.0
+todos,b,animal,3,-62.5,0.0
+todos,b,animal,4,-57.5,0.0
+todos,b,animal,5,-52.5,0.0
+todos,b,animal,6,-47.5,0.0
+todos,b,animal,7,-42.5,1e-05
+todos,b,animal,8,-37.5,3e-05
+todos,b,animal,9,-32.5,0.00023
+todos,b,animal,10,-27.5,0.00077
+todos,b,animal,11,-22.5,0.00179
+todos,b,animal,12,-17.5,0.00551
+todos,b,animal,13,-12.5,0.01626
+todos,b,animal,14,-7.5,0.05779
+todos,b,animal,15,-2.5,0.16205
+todos,b,animal,16,2.5,0.27638
+todos,b,animal,17,7.5,0.14279
+todos,b,animal,18,12.5,0.10167
+todos,b,animal,19,17.5,0.07911
+todos,b,animal,20,22.5,0.05694
+todos,b,animal,21,27.5,0.04012
+todos,b,animal,22,32.5,0.02736
+todos,b,animal,23,37.5,0.01562
+todos,b,animal,24,42.5,0.00867
+todos,b,animal,25,47.5,0.004
+todos,b,animal,26,52.5,0.00166
+todos,b,animal,27,57.5,0.00085
+todos,b,animal,28,62.5,0.00032
+todos,b,animal,29,67.5,6e-05
+todos,b,animal,30,72.5,0.0
+todos,b,animal,31,77.5,0.0
+todos,b,fondo,0,-77.5,0.0
+todos,b,fondo,1,-72.5,0.0
+todos,b,fondo,2,-67.5,0.0
+todos,b,fondo,3,-62.5,2e-05
+todos,b,fondo,4,-57.5,0.00023
+todos,b,fondo,5,-52.5,0.00039
+todos,b,fondo,6,-47.5,0.00077
+todos,b,fondo,7,-42.5,0.00089
+todos,b,fondo,8,-37.5,0.00187
+todos,b,fondo,9,-32.5,0.00355
+todos,b,fondo,10,-27.5,0.00455
+todos,b,fondo,11,-22.5,0.00569
+todos,b,fondo,12,-17.5,0.01159
+todos,b,fondo,13,-12.5,0.02419
+todos,b,fondo,14,-7.5,0.05132
+todos,b,fondo,15,-2.5,0.12474
+todos,b,fondo,16,2.5,0.24524
+todos,b,fondo,17,7.5,0.13309
+todos,b,fondo,18,12.5,0.0965
+todos,b,fondo,19,17.5,0.08008
+todos,b,fondo,20,22.5,0.06005
+todos,b,fondo,21,27.5,0.04471
+todos,b,fondo,22,32.5,0.03582
+todos,b,fondo,23,37.5,0.02767
+todos,b,fondo,24,42.5,0.01962
+todos,b,fondo,25,47.5,0.01348
+todos,b,fondo,26,52.5,0.0065
+todos,b,fondo,27,57.5,0.00288
+todos,b,fondo,28,62.5,0.00152
+todos,b,fondo,29,67.5,0.00195
+todos,b,fondo,30,72.5,0.00059
+todos,b,fondo,31,77.5,0.0005

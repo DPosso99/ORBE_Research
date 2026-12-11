@@ -1,0 +1,7 @@
+medida,grupo bajo,grupo alto,n por grupo,dice mediano bajo,dice mediano alto,p (Mann-Whitney),delta de Cliff (alto frente a bajo),IC 95 %
+contraste de color perro/fondo (ΔE76),contraste bajo,contraste alto,123,0.9831073646544578,0.984248238311486,0.14293264384847298,0.10813669112300883,-0.03 a 0.26
+área del perro (fracción),perro pequeño,perro grande,123,0.983566719679538,0.9866302053231883,0.22369343979661804,0.08982748364069004,-0.05 a 0.24
+textura del perro (desviación local),pelaje homogéneo,pelaje con textura,123,0.983566719679538,0.980317904653668,0.8088424203428071,-0.01791261815057177,-0.14 a 0.13
+"densidad de bordes (Canny, imagen)",pocos bordes,muchos bordes,123,0.9812457600935446,0.9877933974278312,0.003706251147557405,0.21415823914336696,0.07 a 0.34
+textura del fondo (desviación local),fondo homogéneo,fondo complejo,123,0.9827341915890604,0.988407621445249,0.04352008480910655,0.14898539229294738,-0.00 a 0.28
+circularidad del contorno,contorno complejo,contorno simple,123,0.9746306718631992,0.9886259238196204,0.000170180072961314,0.27741423755700967,0.15 a 0.43

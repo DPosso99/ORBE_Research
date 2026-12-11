@@ -1,0 +1,46 @@
+# Protocolo v1 · ORBE-U · Oxford-IIIT Pet (perros)
+# U-Net y ORBE-U usan este mismo archivo: solo cambia experimento.modelo.
+# Cada corrida copia la configuración completa a su carpeta (config.yaml).
+
+experimento:
+  modelo: unet              # "unet" | el nombre con el que se registre ORBE-U
+  base_filters: 32          # 32 (≈ 7,8 M parámetros) o 64 (≈ 31 M), según el piloto (D-19)
+  semilla: 0                # 0, 1, 2, 3, 4 para las 5 semillas (D-09)
+  nombre_corrida: null      # null → <modelo>_f<base_filters>_s<semilla>
+
+datos:
+  raiz: /content/datos/oxford-iiit-pet
+  particion: null           # ruta a splits.json (obligatoria para entrenar)
+  lado: 256                 # lado corto y tamaño del recorte (D-06)
+  excluir_sin_animal: true  # las 9 imágenes sin animal no se usan para entrenar (D-17)
+  gatos: false              # true → suma al entrenamiento todos los gatos del dataset (la prueba sigue siendo de perros)
+  num_workers: 2            # Colab gratuito tiene 2 CPU
+
+aumento:                    # H5 · solo en entrenamiento
+  volteo_horizontal: 0.5
+  rotacion_grados: 15
+  escala: [0.8, 1.2]
+  prob_afin: 0.7
+  color: 0.2
+  prob_color: 0.8
+
+entrenamiento:
+  epocas_max: 80
+  lote: 8
+  lr: 0.001                 # AdamW
+  weight_decay: 0.0001
+  paciencia_early_stopping: 12   # épocas sin mejorar el Dice de validación
+  plateau_factor: 0.5            # ReduceLROnPlateau: lr × 0,5 ...
+  plateau_paciencia: 5           # ... tras 5 épocas sin mejorar
+  amp: true                      # float16 con GradScaler (solo si hay GPU)
+
+perdida:                    # H3
+  peso_bce: 1.0
+  peso_dice: 1.0
+
+representaciones:
+  n_imagenes: 32            # imágenes fijas de validación (las primeras por nombre)
+  epocas: [0, 10]           # 0 = antes de entrenar; la final se añade siempre (mejor modelo)
+
+salida:
+  carpeta_corridas: /content/drive/MyDrive/ORBE_Research_entrega_final/modelo/runs

@@ -1,0 +1,19 @@
+# Tema de la demo (demo/app.py). Streamlit lo lee de la carpeta desde donde se lanza:
+#   python -m streamlit run demo/app.py
+[theme]
+base = "light"
+primaryColor = "#0B7A3E"
+backgroundColor = "#E8ECEE"
+secondaryBackgroundColor = "#DCE2E5"
+textColor = "#1F252B"
+borderColor = "#C3CBD1"
+font = "Bahnschrift, 'DIN Alternate', 'Roboto Condensed', 'Arial Narrow', sans-serif"
+headingFont = "Bahnschrift, 'DIN Alternate', 'Roboto Condensed', 'Arial Narrow', sans-serif"
+baseFontSize = 17
+baseRadius = "8px"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

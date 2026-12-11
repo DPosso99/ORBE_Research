@@ -1,0 +1,3 @@
+Aquí se descarga el dataset Oxford-IIIT Pet (carpeta oxford-iiit-pet, unos 800 MB).
+Los cuadernos lo descargan solos si no lo encuentran. No se entrega con el proyecto.
+Para usar una copia en otra carpeta, definir la variable de entorno ORBE_PETS_ROOT con su ruta.

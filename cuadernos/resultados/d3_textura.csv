@@ -1,0 +1,5 @@
+medida,animal,frontera,fondo,separación mediana,Q1,Q3
+Desviación local,0.05611,0.08564,0.04856,0.41331,0.30803,0.60055
+"Gabor, longitud de onda 4",0.00931,0.01352,0.00974,0.43292,0.29987,0.61072
+"Gabor, longitud de onda 8",0.01055,0.01589,0.00917,0.41288,0.28163,0.55765
+LBP no uniforme,0.11757,0.11195,0.13995,0.1424,0.09324,0.20404

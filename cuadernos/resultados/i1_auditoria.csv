@@ -1,0 +1,11 @@
+Qué se verificó,Archivos examinados,Resultado,Inconsistencias,Decisión,Pendiente
+Organización de directorios y archivos,"images/, annotations/trimaps/, annotations/xmls/, listas","7390 imágenes .jpg, 7390 trimaps, 3686 xml",7390 archivos ._ en trimaps; archivos .mat en images,Se ignoran los ._ y los .mat,Ninguno
+Identificadores y listas oficiales,"list.txt, trainval.txt, test.txt",7349 filas en list.txt; 3680 en trainval y 3669 en test,41 imágenes sin fila en list.txt,Las imágenes fuera de las listas no se usan,Ninguno
+Especie según la regla de la mayúscula,list.txt,0 incoherencias,El README intercambia los rangos de razas (dice 25 de gato y 12 de perro),"Se usa la especie de list.txt y la regla de la mayúscula, que coinciden",Ninguno
+Archivos corruptos,7390 imágenes decodificadas por completo,0 no se pueden decodificar,,Se excluyen,Ninguno
+Formatos,cabecera de cada imagen,10 no son JPEG; 12 no son RGB,Extensión .jpg con otro contenido o modo,Se convierten a RGB al leer,Ninguno
+Correspondencia imagen-máscara,trimaps,0 sin trimap; 0 con otro tamaño,,Se excluyen,Ninguno
+Valores de etiquetas,trimaps,"0 con valores fuera de 1, 2 y 3; 23 sin animal",,Se excluyen,Ninguno
+Duplicados exactos,SHA-256 de cada imagen,29 grupos idénticos,0 cruzan trainval y test,Se saca la copia de trainval; la prueba no se toca,Ninguno
+Casi duplicados entre conjuntos,pHash de cada imagen (distancia de Hamming <= 8),"25 pares candidatos, 18 con distancia 0",20 copias entre conjuntos (fuga entre entrenamiento y prueba),Se quita la copia de entrenamiento o validación; la prueba no se toca,Ninguno
+Separaciones,"trainval.txt, test.txt","train 2101, validación 367, prueba 2481",El paquete de ORBE-U trae otro reparto (70/15/15 al azar con gatos),"Partición del equipo, verificada con su huella SHA-256","La prueba se usa una sola vez, al final"

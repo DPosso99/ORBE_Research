@@ -1,0 +1,7 @@
+,predicción,resultado,cumple
+P1,Sube la Precision,Δ = -0.0013 (IC95 -0.0036 a +0.0010),False
+P2,No baja el Recall,Δ = +0.0004 (IC95 -0.0011 a +0.0021),True
+P3,Mejora mayor donde la textura no distingue,"ρ(Δ Precision, sep. Gabor) = +0.031, p = 0.5602",False
+P4,dec1.fusion más selectiva,"canales selectivos 33.1 % → 30.1 %, p = 0.246",False
+P5,dec1.fusion depende menos del color,ρ con ΔE76: U-Net +0.35 (fijado 0.35) → ORBE-U +0.22,True
+H2,Dice global por encima de la variación entre semillas,"Δ = -0.0002, p = 0.873",False

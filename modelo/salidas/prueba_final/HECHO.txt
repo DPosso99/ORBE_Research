@@ -1,0 +1,2 @@
+Prueba evaluada el 2026-12-03 04:50 con las corridas: unet_atencion_f32_s0, unet_atencion_f32_s1, unet_atencion_f32_s2, unet_atencion_f32_s3, unet_atencion_f32_s4, unet_f32_s0, unet_f32_s1, unet_f32_s2, unet_f32_s3, unet_f32_s4, unet_resnet34_azar_f32_s0, unet_resnet34_azar_f32_s1, unet_resnet34_azar_f32_s2, unet_resnet34_azar_f32_s3, unet_resnet34_azar_f32_s4, unet_resnet34_f32_s0, unet_resnet34_f32_s1, unet_resnet34_f32_s2, unet_resnet34_f32_s3, unet_resnet34_f32_s4
+Huella de la partición: 8a0dd2ab59c122245776feb3b54c7ebc9310b433ed0fbb564f1f438f585b61d5

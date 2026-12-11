@@ -1,0 +1,26 @@
+id_a,conjunto_a,id_b,conjunto_b,distancia,decisión del equipo
+german_shorthaired_19,test,german_shorthaired_179,validation,0,se quitó una copia
+german_shorthaired_20,test,german_shorthaired_180,train,0,se quitó una copia
+german_shorthaired_3,test,german_shorthaired_150,validation,0,se quitó una copia
+great_pyrenees_89,test,great_pyrenees_173,train,0,se quitó una copia
+japanese_chin_20,test,japanese_chin_176,train,0,se quitó una copia
+japanese_chin_200,test,japanese_chin_187,train,0,se quitó una copia
+japanese_chin_78,test,japanese_chin_188,train,0,se quitó una copia
+japanese_chin_81,test,japanese_chin_158,train,0,se quitó una copia
+japanese_chin_85,test,japanese_chin_137,validation,0,se quitó una copia
+japanese_chin_88,test,japanese_chin_140,train,0,se quitó una copia
+keeshond_167,validation,keeshond_103,train,0,se quitó una copia
+keeshond_27,test,keeshond_175,validation,0,se quitó una copia
+keeshond_47,test,keeshond_141,train,0,se quitó una copia
+keeshond_97,test,keeshond_140,train,0,se quitó una copia
+keeshond_99,test,keeshond_152,train,0,se quitó una copia
+leonberger_1,test,leonberger_187,train,0,se quitó una copia
+leonberger_2,test,leonberger_189,train,0,se quitó una copia
+newfoundland_2,test,newfoundland_149,validation,0,se quitó una copia
+newfoundland_149,validation,newfoundland_172,train,4,se quitó una copia
+newfoundland_2,test,newfoundland_172,train,4,se quitó una copia
+newfoundland_160,validation,newfoundland_161,train,6,se quitó una copia
+leonberger_193,test,english_cocker_spaniel_131,train,8,se mantienen (revisadas: fotos distintas)
+shiba_inu_183,validation,shiba_inu_186,train,8,se mantienen (revisadas: fotos distintas)
+staffordshire_bull_terrier_143,validation,staffordshire_bull_terrier_155,train,8,se mantienen (revisadas: fotos distintas)
+staffordshire_bull_terrier_169,validation,staffordshire_bull_terrier_171,train,8,se mantienen (revisadas: fotos distintas)

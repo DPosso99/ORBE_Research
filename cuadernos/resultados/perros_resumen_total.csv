@@ -1,0 +1,4 @@
+method,todos,animal,fondo,frontera,frontera/fondo,AUC animal/fondo,AUC desv. entre imagenes,n imagenes
+Canny,todos,0.1473,0.1215,0.177,1.4565,0.5126,0.0495,400
+LoG,todos,0.0059,0.0048,0.0094,1.9748,0.5908,0.163,400
+Sobel,todos,0.0454,0.0413,0.0673,1.6294,0.5879,0.1998,400

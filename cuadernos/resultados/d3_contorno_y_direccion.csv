@@ -1,0 +1,6 @@
+,media,mediana,Q1,Q3,"media, contraste 1 bajo","media, contraste 2 medio","media, contraste 3 alto"
+cont_cobertura,0.7178,0.738,0.6379,0.8224,0.7168,0.7133,0.7234
+cont_cobertura_azar,0.4936,0.473,0.3527,0.625,0.4877,0.4917,0.5015
+cont_precision,0.062,0.0516,0.0366,0.0749,0.0615,0.0603,0.0642
+cont_precision_azar,0.0373,0.0343,0.0279,0.0422,0.0376,0.0362,0.038
+cont_alineacion,0.7917,0.792,0.7323,0.8495,0.7941,0.7865,0.7943

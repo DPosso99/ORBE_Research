@@ -1,0 +1,7 @@
+,predicción,resultado,cumple
+Q1,Dice global por encima de la variación entre semillas,"Δ = +0.0214, p = 0.008",True
+Q2,Mejora mayor donde la textura no distingue,"ρ(Δ Dice, sep. Gabor) = -0.111, p = 0.0327",True
+Q3,Sube la Precision,Δ = +0.0216 (IC95 +0.0159 a +0.0278),True
+Q4,No baja el Recall,Δ = +0.0164 (IC95 +0.0122 a +0.0215),True
+Q5,enc4 y el cuello más selectivos,enc4: 10.9 % → 3.6 % (p = 0.008) · bottleneck: 27.3 % → 18.0 % (p = 0.008),False
+Q6,La mejora viene del preentrenamiento,sin control,

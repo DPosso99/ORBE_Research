@@ -1,0 +1,19 @@
+# Probado con Python 3.12 en Windows (CPU) y en Colab/Kaggle (GPU)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+scikit-image>=0.24
+opencv-python>=4.10
+albumentations==2.0.8
+torch>=2.3
+torchvision>=0.18
+matplotlib>=3.8
+PyYAML>=6.0
+pillow>=10.0
+joblib>=1.4
+ImageHash>=4.3
+pyarrow>=15.0
+notebook>=7.0
+pytest>=8.0
+streamlit>=1.67

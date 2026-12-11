@@ -1,0 +1,5 @@
+,mean,std,min,25%,50%,75%,max
+"Potencia en frecuencias bajas (hasta 0,05)",0.85287,0.08391,0.46384,0.80373,0.86788,0.91509,0.98826
+"Potencia en frecuencias medias (0,05 a 0,15)",0.10239,0.05427,0.00873,0.06014,0.09089,0.13073,0.30863
+"Potencia en frecuencias altas (desde 0,15)",0.04474,0.03537,0.00246,0.02061,0.03617,0.05735,0.23168
+Pendiente del espectro,2.85495,0.31806,1.81549,2.63387,2.86266,3.06152,3.93551

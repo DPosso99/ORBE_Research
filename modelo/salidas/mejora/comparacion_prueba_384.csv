@@ -1,0 +1,5 @@
+modelo,Dice medio,Dice mediana,"fotos < 0,90","fotos < 0,80"
+ResNet-34 · 256 px,0.9777,0.9963,122,48
+ResNet-34 · 256 px + TTA,0.9799,0.997,105,43
+ResNet-34 + gatos · 384 px,0.9788,0.9974,122,47
+ResNet-34 + gatos · 384 px + TTA,0.9812,0.9981,108,44

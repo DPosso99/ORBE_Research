@@ -1,0 +1,41 @@
+experimento:
+  modelo: unet
+  base_filters: 32
+  semilla: 0
+  nombre_corrida: unet_f32_s0
+  parametros: 7763041
+datos:
+  raiz: /tmp/datos/oxford-iiit-pet
+  particion: /kaggle/working/unet/salidas/particion/splits.json
+  lado: 256
+  excluir_sin_animal: true
+  num_workers: 2
+  huella_particion: 8a0dd2ab59c122245776feb3b54c7ebc9310b433ed0fbb564f1f438f585b61d5
+aumento:
+  volteo_horizontal: 0.5
+  rotacion_grados: 15
+  escala:
+  - 0.8
+  - 1.2
+  prob_afin: 0.7
+  color: 0.2
+  prob_color: 0.8
+entrenamiento:
+  epocas_max: 80
+  lote: 8
+  lr: 0.001
+  weight_decay: 0.0001
+  paciencia_early_stopping: 12
+  plateau_factor: 0.5
+  plateau_paciencia: 5
+  amp: true
+perdida:
+  peso_bce: 1.0
+  peso_dice: 1.0
+representaciones:
+  n_imagenes: 32
+  epocas:
+  - 0
+  - 10
+salida:
+  carpeta_corridas: /kaggle/working/runs

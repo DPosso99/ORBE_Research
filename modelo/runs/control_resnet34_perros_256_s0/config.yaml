@@ -1,0 +1,47 @@
+experimento:
+  modelo: unet_resnet34_multitarea
+  base_filters: 32
+  semilla: 0
+  nombre_corrida: control_resnet34_perros_256_s0
+  n_razas: 37
+  parametros: 23731943
+datos:
+  raiz: /content/datos/oxford-iiit-pet
+  particion: /content/drive/MyDrive/ORBE_Research_entrega_final/modelo/salidas/particion/splits.json
+  lado: 256
+  excluir_sin_animal: true
+  gatos: false
+  num_workers: 12
+  huella_particion: 8a0dd2ab59c122245776feb3b54c7ebc9310b433ed0fbb564f1f438f585b61d5
+aumento:
+  volteo_horizontal: 0.5
+  rotacion_grados: 15
+  escala:
+  - 0.8
+  - 1.2
+  prob_afin: 0.7
+  color: 0.2
+  prob_color: 0.8
+entrenamiento:
+  epocas_max: 80
+  lote: 8
+  lr: 0.001
+  weight_decay: 0.0001
+  paciencia_early_stopping: 12
+  plateau_factor: 0.5
+  plateau_paciencia: 5
+  amp: true
+perdida:
+  peso_bce: 1.0
+  peso_dice: 1.0
+representaciones:
+  n_imagenes: 32
+  epocas:
+  - 0
+  - 10
+salida:
+  carpeta_corridas: /content/drive/MyDrive/ORBE_Research_entrega_final/modelo/runs
+multitarea:
+  peso_cabeza: 0.0
+  peso_raza: 0.0
+  factor_lr_resnet: 0.1

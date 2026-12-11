@@ -1,0 +1,9 @@
+datos/oxford-iiit-pet/
+datos/*.tar.gz
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+last.pt
+*.tmp
+~$*
+.venv/

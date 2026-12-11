@@ -1,0 +1,5 @@
+id_a,conjunto_a,id_b,conjunto_b,distancia
+leonberger_193,test,english_cocker_spaniel_131,train,8
+shiba_inu_183,val,shiba_inu_186,train,8
+staffordshire_bull_terrier_143,val,staffordshire_bull_terrier_155,train,8
+staffordshire_bull_terrier_169,val,staffordshire_bull_terrier_171,train,8

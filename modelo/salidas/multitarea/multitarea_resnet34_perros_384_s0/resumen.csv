@@ -1,0 +1,5 @@
+tarea,métrica,conjunto,valor
+Máscara del animal,Dice medio,prueba (2481),0.9875102279544503
+Caja de la cabeza,IoU medio,validación (367),0.8588919446363595
+Caja de la cabeza,"fotos con IoU ≥ 0,5",validación,0.997275204359673
+Raza (25 de perro),acierto,prueba (2481),0.9141475211608222

@@ -1,0 +1,11 @@
+,omega cuadrado
+Luminosidad media (L),0.3894
+Densidad de bordes (Canny),0.377
+LBP no uniforme,0.3383
+Saturación media (S),0.2996
+Croma medio,0.2944
+"Gabor, longitud de onda 8",0.2684
+"Gabor, longitud de onda 4",0.2418
+Sobel medio,0.2256
+Desviación local,0.2034
+Pendiente del espectro (imagen),0.1365
